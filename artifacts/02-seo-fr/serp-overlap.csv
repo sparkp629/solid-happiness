@@ -1,0 +1,29 @@
+keyword_a,keyword_b,top10_a,top10_b,shared_domains,jaccard,shared_domain_list
+abaya,djellaba homme,10,10,0,0.0,
+abaya,jilbab,10,9,3,0.1875,fr.wikipedia.org|nabira.fr|neyssa-shop.com
+abaya,khimar,10,9,3,0.1875,jennah-boutique.com|nabira.fr|neyssa-shop.com
+abaya,mode islamique,10,9,2,0.1176,jennah-boutique.com|neyssa-shop.com
+abaya,qamis,10,10,3,0.1765,brentinyparis.com|fr.wikipedia.org|neyssa-shop.com
+abaya,tenue musulmane,10,9,3,0.1875,jennah-boutique.com|nabira.fr|neyssa-shop.com
+abaya,vêtement femme voilée,10,10,3,0.1765,jennah-boutique.com|nabira.fr|neyssa-shop.com
+djellaba homme,jilbab,10,9,0,0.0,
+djellaba homme,khimar,10,9,0,0.0,
+djellaba homme,mode islamique,10,9,0,0.0,
+djellaba homme,qamis,10,10,1,0.0526,my-qamis.com
+djellaba homme,tenue musulmane,10,9,1,0.0556,amazon.fr
+djellaba homme,vêtement femme voilée,10,10,0,0.0,
+jilbab,khimar,9,9,3,0.2,nabira.fr|neyssa-shop.com|oummi-abi-moi.com
+jilbab,mode islamique,9,9,3,0.2,almoultazimoun.com|fr.pinterest.com|neyssa-shop.com
+jilbab,qamis,9,10,2,0.1176,fr.wikipedia.org|neyssa-shop.com
+jilbab,tenue musulmane,9,9,3,0.2,fr.pinterest.com|nabira.fr|neyssa-shop.com
+jilbab,vêtement femme voilée,9,10,3,0.1875,almoultazimoun.com|nabira.fr|neyssa-shop.com
+khimar,mode islamique,9,9,2,0.125,jennah-boutique.com|neyssa-shop.com
+khimar,qamis,9,10,1,0.0556,neyssa-shop.com
+khimar,tenue musulmane,9,9,3,0.2,jennah-boutique.com|nabira.fr|neyssa-shop.com
+khimar,vêtement femme voilée,9,10,3,0.1875,jennah-boutique.com|nabira.fr|neyssa-shop.com
+mode islamique,qamis,9,10,1,0.0556,neyssa-shop.com
+mode islamique,tenue musulmane,9,9,6,0.5,fr.pinterest.com|jennah-boutique.com|mayssa.fr|mimoza-store.com|neyssa-shop.com|oummimuslim.com
+mode islamique,vêtement femme voilée,9,10,6,0.4615,almoultazimoun.com|anika-boutique.com|jennah-boutique.com|mayssa.fr|neyssa-shop.com|oummimuslim.com
+qamis,tenue musulmane,10,9,1,0.0556,neyssa-shop.com
+qamis,vêtement femme voilée,10,10,1,0.0526,neyssa-shop.com
+tenue musulmane,vêtement femme voilée,9,10,6,0.4615,jennah-boutique.com|layla-andco.com|mayssa.fr|nabira.fr|neyssa-shop.com|oummimuslim.com

@@ -1,0 +1,16 @@
+{
+  "gate": 0,
+  "status": "PASSED",
+  "human_approval": "APPROVED",
+  "approved_at": "2026-08-29T14:14:30Z",
+  "approved_by": "Commanditaire (utilisateur de la session)",
+  "approval_statement": "J'approuve la porte 0",
+  "approved_inventory_sha256": "079bc4c31eb19267ec5074785d1280d4df45389611ed8f54a8e7b08eca16e467",
+  "approved_source_manifest_sha256": "b5702550ecc70d780db2f7672d3b5f32cd1285bdd8b269fac62544039df2687c",
+  "approved_aliases_sha256": "c01fd336ca8e3f2973b6eec75f43feea9ab5ca0b590e3a44ec956e9cceb9a9bb",
+  "approved_source_map_sha256": "7da797c45815199901ed389bf4b43d82e43e9180b876a62dbdc0d5326af507f7",
+  "generated_at": "2026-08-29T14:10:36.593168+00:00",
+  "source_count": 9,
+  "blocking_errors": [],
+  "open_dependencies": 4
+}

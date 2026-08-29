@@ -1,0 +1,20 @@
+{
+  "collected_at": "2026-08-29T16:59:41.374183+00:00",
+  "duration_ms": 4046,
+  "endpoint": "/keywords/overview",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "keyword": "khimar",
+    "requested_data": [
+      "metrics",
+      "serp"
+    ]
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-overview-5368d463094e.json",
+  "raw_sha256": "cfc59d179f1871e9e95e2965d7632f0a86dcac5ae525303442f3fe3e2f9d738f",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

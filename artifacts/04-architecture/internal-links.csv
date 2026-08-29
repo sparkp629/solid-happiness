@@ -1,0 +1,13 @@
+source_page,target_page,anchor_intent
+HOME,PILLAR-F,Découvrir l’univers femme
+HOME,PILLAR-H,Découvrir l’univers homme
+PILLAR-F,CAT-ABAYA,Comprendre et voir les abayas
+PILLAR-F,CAT-JILBAB,Comparer les jilbabs
+PILLAR-F,CAT-KHIMAR,Comparer les khimars
+CAT-ABAYA,PILLAR-F,Comparer avec les autres catégories femme
+CAT-JILBAB,CAT-KHIMAR,Comparer jilbab et khimar
+CAT-KHIMAR,CAT-JILBAB,Comparer khimar et jilbab
+PILLAR-H,CAT-QAMIS,Comprendre et voir les qamis
+PILLAR-H,CAT-DJELLABA,Voir les djellabas homme
+CAT-QAMIS,CAT-DJELLABA,Comparer avec la djellaba
+CAT-DJELLABA,CAT-QAMIS,Comparer avec le qamis

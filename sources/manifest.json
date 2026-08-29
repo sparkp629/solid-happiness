@@ -1,0 +1,105 @@
+{
+  "generated_at": "2026-08-29T14:10:36.593168+00:00",
+  "knowledge_status": "DONNEE_MESUREE",
+  "sources": [
+    {
+      "canonical_name": "Task.md",
+      "role": "Cahier des charges SEO et segments",
+      "priority": 3,
+      "state": "PRESENT_NON_EMPTY",
+      "bytes": 7710,
+      "lines": 19,
+      "sha256": "8c0f945b976ab76f7afce51948f7b12c16e69efabf04250db1a6ca5f6fb2d627",
+      "source_path": "Task.md",
+      "frozen_path": "sources/originals/Task.md"
+    },
+    {
+      "canonical_name": "New Strategy.md",
+      "role": "Contexte et pistes commerciales",
+      "priority": 8,
+      "state": "PRESENT_NON_EMPTY",
+      "bytes": 4536,
+      "lines": 10,
+      "sha256": "1a294f0d00d71439c758ffdacf0338a175df4885c2863be29715ac8442543e08",
+      "source_path": "New Strategy.md",
+      "frozen_path": "sources/originals/New Strategy.md"
+    },
+    {
+      "canonical_name": "Copy.md",
+      "role": "Techniques de persuasion",
+      "priority": 9,
+      "state": "PRESENT_NON_EMPTY",
+      "bytes": 3722,
+      "lines": 53,
+      "sha256": "a6fbc574389a33c2a7cc9382c2665a18f4f46cd7e91ff27606b86f6308446ef0",
+      "source_path": "Copy.md",
+      "frozen_path": "sources/originals/Copy.md"
+    },
+    {
+      "canonical_name": "4 - bulldozer.md",
+      "role": "Structure source à trous",
+      "priority": 5,
+      "state": "PRESENT_NON_EMPTY",
+      "bytes": 7303,
+      "lines": 161,
+      "sha256": "ce92faf5cb64bfda8bad3ee2193c683a5ed913645a8a13a0862751541ed9ad93",
+      "source_path": "4 - bulldozer.md",
+      "frozen_path": "sources/originals/4 - bulldozer.md"
+    },
+    {
+      "canonical_name": "2bulldozer-ismcouture.md",
+      "role": "Exemples exploratoires et source de nomenclature",
+      "priority": 7,
+      "state": "PRESENT_NON_EMPTY",
+      "bytes": 13980,
+      "lines": 433,
+      "sha256": "bc0d47c21721f5fde637b05a8f098bded2a0474c55175d375c3b5d255581a758",
+      "source_path": "2bulldozer-ismcouture.md",
+      "frozen_path": "sources/originals/2bulldozer-ismcouture.md"
+    },
+    {
+      "canonical_name": "5 bulldozer et variantes.md",
+      "role": "Nomenclature clarifiée",
+      "priority": 6,
+      "state": "PRESENT_NON_EMPTY",
+      "bytes": 3319,
+      "lines": 259,
+      "sha256": "89d00b47f1b7b5806abd4f1b05ff958e18229d10bf94962ec32bc855b0b95a0b",
+      "source_path": "5 bulldozer et variantes.md",
+      "frozen_path": "sources/originals/5 bulldozer et variantes.md"
+    },
+    {
+      "canonical_name": "Final-Prompt-Variante.md",
+      "role": "Règles de sélection et traçabilité",
+      "priority": 4,
+      "state": "PRESENT_NON_EMPTY",
+      "bytes": 2899,
+      "lines": 38,
+      "sha256": "41122674062fba36c9ba3eb8a4c9fed61e91ba76a316025dff82ee93bc12cb73",
+      "source_path": "Final-Prompt-Variante.md",
+      "frozen_path": "sources/originals/Final-Prompt-Variante.md"
+    },
+    {
+      "canonical_name": "TitlesMagnetico.md",
+      "role": "Règles de titrage après rédaction",
+      "priority": 11,
+      "state": "PRESENT_NON_EMPTY",
+      "bytes": 2600,
+      "lines": 26,
+      "sha256": "7953dbb436e8a450a45e179764a281aa41d1699e2539c290cc2276e1945913f9",
+      "source_path": "TitlesMagnetico.md",
+      "frozen_path": "sources/originals/TitlesMagnetico.md"
+    },
+    {
+      "canonical_name": "Matière brute ismcouture.txt",
+      "role": "Matière créative non factuelle",
+      "priority": 10,
+      "state": "PRESENT_NON_EMPTY",
+      "bytes": 12019,
+      "lines": 55,
+      "sha256": "4c63356ba03715f5ff835b4554c358b66b138b57d53218cc9aa998a3b11fad42",
+      "source_path": "Matière brute ismcouture.txt",
+      "frozen_path": "sources/originals/Matière brute ismcouture.txt"
+    }
+  ]
+}

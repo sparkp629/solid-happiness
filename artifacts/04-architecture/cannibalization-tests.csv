@@ -1,0 +1,7 @@
+pair,serp_signal,decision,reason
+PILLAR-F <> CAT-ABAYA,Chevauchement top10 0.188 environ,SEPARER,Pilier générique vs intention définition/produit abaya
+PILLAR-F <> CAT-JILBAB,Chevauchement top10 0.200,SEPARER,Requête générique vs produit et variantes jilbab
+PILLAR-F <> CAT-KHIMAR,Chevauchement top10 0.125–0.200,SEPARER,Requête générique vs produit khimar
+CAT-JILBAB <> CAT-KHIMAR,Chevauchement top10 0.200,SEPARER_ET_LIER,Produits et variantes distincts malgré boutiques communes
+PILLAR-H <> CAT-QAMIS/CAT-DJELLABA,Intention pilier non mesurée exactement; SERP produits distinctes,SEPARER_PRUDEMMENT,Le pilier compare; les catégories répondent à l’achat
+CAT-QAMIS <> CAT-DJELLABA,Chevauchement top10 0.053,SEPARER,SERP nettement distinctes

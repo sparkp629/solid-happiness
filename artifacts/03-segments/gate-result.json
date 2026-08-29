@@ -1,0 +1,15 @@
+{
+  "gate": 3,
+  "status": "PASSED_TECHNICAL",
+  "human_approval": "NOT_REQUIRED",
+  "candidate_count": 9,
+  "retained_count": 7,
+  "rejected_count": 1,
+  "merged_count": 1,
+  "bofu_blocked_count": 3,
+  "blocking_errors": [],
+  "warnings": [
+    "Croyances intérieures non corroborées par voix client.",
+    "Trois candidats BOFU restent bloqués par les données commerçant manquantes."
+  ]
+}

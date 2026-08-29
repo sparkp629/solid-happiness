@@ -1,0 +1,22 @@
+{
+  "collected_at": "2026-08-29T16:43:14.366308+00:00",
+  "duration_ms": 4514,
+  "endpoint": "/keywords/questions",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "exact_match": false,
+    "keep_only_paa": false,
+    "keyword": "mode islamique",
+    "lineCount": 100,
+    "order": "desc",
+    "order_by": "volume",
+    "page": 1
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-questions-38408aaf521b.json",
+  "raw_sha256": "e618dbde5e6a1a7f337043d8b21ce47cbfe6e71b0ae7d89009badf5b087c1fbc",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

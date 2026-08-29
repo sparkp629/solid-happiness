@@ -1,0 +1,20 @@
+forms:
+  guide_navigation:
+    enabled: true
+    personal_data: false
+    fields:
+      - name: universe
+        type: choice
+        options: [femme, homme, comparer]
+      - name: need
+        type: choice
+        options: [comprendre, comparer, voir_une_categorie]
+    result: redirect_to_relevant_guide_or_category
+  product_alert:
+    enabled: false
+    reason: "Aucune liste d'attente ou finalité confirmée"
+    minimum_fields: [email, category, consent]
+    forbidden_fields: [religion, origine, opinion_politique, sante]
+  qualification_quiz:
+    enabled: false
+    reason: "Aucun besoin démontré de chronomètre, score ou qualification commerciale"

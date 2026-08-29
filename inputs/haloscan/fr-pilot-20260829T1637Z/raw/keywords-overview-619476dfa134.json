@@ -1,0 +1,493 @@
+{
+  "ads_metrics": {
+    "competition": 0.99,
+    "cpc": 0.42,
+    "impressions": 4,
+    "keyword_id": 8204299,
+    "provider_id": 1,
+    "search_date": "2022-07-13",
+    "volume": 70
+  },
+  "errors": [],
+  "keyword": "mode islamique",
+  "seo_metrics": {
+    "allintitle_count": "NA",
+    "keyword_count": 21,
+    "keyword_visibility_index": 29.19,
+    "kgr": "NA",
+    "results_count": 134,
+    "volume": 70
+  },
+  "serp": {
+    "failure_reason": null,
+    "keyword": "mode islamique",
+    "response_code": null,
+    "response_time": "1.138 secs",
+    "result_count": 46,
+    "results": {
+      "serp": [
+        {
+          "description": "Découvrez notre boutique musulmane en ligne : vêtements islamiques modernes, hijabs, abayas, khimars, jupes longues et accessoires.",
+          "domain_gmb_bl": 0,
+          "dvi": 35,
+          "position": 1,
+          "rdvi": 35,
+          "root_domain_gmb_bl": 0,
+          "title": "Boutique Musulmane : Mode Islamique Élégante et Moderne ...",
+          "url": "https://oummimuslim.com/"
+        },
+        {
+          "description": "Retrouver nos vêtements pour la femme musulmane, femme voilée. Découvrez vetement femme musulmane: hijab pas cher, abaya femme etc. Livraison rapide.",
+          "domain_gmb_bl": 1,
+          "dvi": 50,
+          "position": 2,
+          "rdvi": 50,
+          "root_domain_gmb_bl": 1,
+          "title": "Neyssa Shop : Boutique musulmane de vêtements musulman ...",
+          "url": "https://neyssa-shop.com/fr/"
+        },
+        {
+          "description": "Tenues islamiques et vêtements pour la femme musulmane voilée, abaya robe ... Nos équipes sélectionne pour vous le meilleur de la mode islamique moderne ...",
+          "domain_gmb_bl": 1,
+          "dvi": 34,
+          "position": 3,
+          "rdvi": 34,
+          "root_domain_gmb_bl": 1,
+          "title": "Vêtement femme musulmane voilée, modest fashion hijab, mode ...",
+          "url": "https://www.mimoza-store.com/fr/164-vetement-femme-musulmane"
+        },
+        {
+          "description": "Boutique de prêt-à-porter modest fashion tendance. Robes, Abayas, Burkini, Ensemble Modest fashion. Un large choix de tenue mastour pour femme voilée pas ...",
+          "domain_gmb_bl": 0,
+          "dvi": 29,
+          "position": 4,
+          "rdvi": 29,
+          "root_domain_gmb_bl": 1,
+          "title": "MAYSSA MODEST FASHION - Tenue modeste pour femme ...",
+          "url": "https://mayssa.fr/"
+        },
+        {
+          "description": "Robe Africaine. Modest. Classy. Confident. In my navy era. ... Différents Style Vestimentaire · Idée Tenue Femme · Mode Femme Voilée · Modèles De Vêtements ...",
+          "domain_gmb_bl": 5,
+          "dvi": 72,
+          "position": 5,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "490 idées de Muslim mode en 2026",
+          "url": "https://fr.pinterest.com/yacriim/muslim-mode/"
+        },
+        {
+          "description": "Nous proposons des abayas, robes longues, jupes longues et vêtements modestes pensés pour toutes les occasions, dans le respect des valeurs et du style. ANIKA ...",
+          "domain_gmb_bl": 0,
+          "dvi": 24,
+          "position": 6,
+          "rdvi": 24,
+          "root_domain_gmb_bl": 0,
+          "title": "ANIKA BOUTIQUE - Mode femme musulmane - Vêtements ...",
+          "url": "https://anika-boutique.com/"
+        },
+        {
+          "description": "Abaya, robe longue, maxi hijab (ou hidjab, foulard, voiles), jupe longue, jilbab (ou jilbeb), sarouel, sweat cape, kimono, prêt à porter, long khimar et même ...",
+          "domain_gmb_bl": 0,
+          "dvi": 28,
+          "position": 7,
+          "rdvi": 29,
+          "root_domain_gmb_bl": 0,
+          "title": "Vêtement musulman & mode islamique",
+          "url": "https://www.almoultazimoun.com/fr/"
+        },
+        {
+          "description": "Abaya de prière hijab intégré jilbab moderne. En savoir plus sur cette Épingle. Intérêts connexes. Jilbeb Style · Vetement Pour Femme Voilée.",
+          "domain_gmb_bl": 5,
+          "dvi": 72,
+          "position": 8,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "900+ idées de VÊTEMENTS MUSULMAN INSTAGRAM en ...",
+          "url": "https://fr.pinterest.com/neyssa_shop/v%C3%AAtements-musulman-instagram/"
+        },
+        {
+          "description": "Marque de prêt a porter modeste JENNAH , , hijab , abayas , tuniques , jupes prêt à porter pour femmes musulmane avec le hijab tendance modest fashion pas ...",
+          "domain_gmb_bl": 0,
+          "dvi": 38,
+          "position": 9,
+          "rdvi": 38,
+          "root_domain_gmb_bl": 2,
+          "title": "JENNAH | Boutique officielle| Hijab, Abaya , Prêt a porter ...",
+          "url": "https://jennah-boutique.com/"
+        },
+        {
+          "description": "Découvrez la dernière mode hijab et robes femmes musulmanes en ligne avec Modanisa. Magasinez pour femmes jilbabs, châles, foulards, abayas et plus.",
+          "domain_gmb_bl": 0,
+          "dvi": 40,
+          "position": 10,
+          "rdvi": 42,
+          "root_domain_gmb_bl": 0,
+          "title": "Modanisa Hijab Mode & Robes musulmanes; Jilbab, Hijab, Châle ...",
+          "url": "https://www.modanisa.com/fr/"
+        },
+        {
+          "description": "Chez CM, notre mission est d'offrir des vêtements de qualité à prix accessibles tout en créant des opportunités pour les femmes talentueuses, parfois freinées ...",
+          "domain_gmb_bl": 0,
+          "dvi": 38,
+          "position": 11,
+          "rdvi": 38,
+          "root_domain_gmb_bl": 1,
+          "title": "Chic & Modesty: Hijabs & Vêtements Modest ...",
+          "url": "https://chicandmodesty.com/"
+        },
+        {
+          "description": "De mode femme voilée à mode femme musulmane, trouvez ce que vous cherchez sur Pinterest ! ... Outfit Eid · Outfit Aid · Tenues Voilées · Tenue Femme Voilee.",
+          "domain_gmb_bl": 5,
+          "dvi": 72,
+          "position": 12,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "Découvrez 500 idées muslim women <3 | mode femme ...",
+          "url": "https://fr.pinterest.com/mnll92/muslim-women-3/"
+        },
+        {
+          "description": "123 produits · ENSEMBLE MYB CHEMISE 61552 NOIR · PANTALON P26013-1 MARRON QUALITÉ ++ · PANTALON 26CY640 TILLEUIL QUALITÉ ++ · PANTALON 26CY634 ECRU QUALITÉ ++ ...",
+          "domain_gmb_bl": 0,
+          "dvi": 27,
+          "position": 13,
+          "rdvi": 27,
+          "root_domain_gmb_bl": 0,
+          "title": "Prêt-à-porter – MYHADAYA",
+          "url": "https://my-hadaya.com/fr/10-pret-a-porter"
+        },
+        {
+          "description": "Nous proposons une large gamme de vêtements de prêt-à-porter modeste, idéals pour les femmes voilées.. Découvrez des collections intemporelles, des pièces ...",
+          "domain_gmb_bl": 0,
+          "dvi": 28,
+          "position": 14,
+          "rdvi": 28,
+          "root_domain_gmb_bl": 0,
+          "title": "Muslim Paradise : boutique musulmane - hijab",
+          "url": "https://muslimparadise.fr/fr/"
+        },
+        {
+          "description": "FEModest est votre boutique spécialisée de vêtement femme voilée chic. Chez FEModest, nous prônons la Modest Fashion, une mode pudique qui fait écho aux valeurs ...",
+          "domain_gmb_bl": 0,
+          "dvi": 20,
+          "position": 15,
+          "rdvi": 20,
+          "root_domain_gmb_bl": 2,
+          "title": "FEModest - Librairie musulmane, Hijab, Abaya ...",
+          "url": "https://femodest.com/"
+        },
+        {
+          "description": "Parmi notre collection, tu trouveras : Abayas simples et élégantes pour un look classique. Abayas papillon ultra-confortables. Robes longues amples idéales pour ...",
+          "domain_gmb_bl": 0,
+          "dvi": 38,
+          "position": 16,
+          "rdvi": 38,
+          "root_domain_gmb_bl": 1,
+          "title": "Vêtement Femme Musulmane chez Moonia Boutique Hijab ...",
+          "url": "https://moonia-boutique.com/"
+        },
+        {
+          "description": "1er site de prêt à porter pour femme musulmane,du hijab à la abaya en passant par le jilbab.",
+          "domain_gmb_bl": 0,
+          "dvi": 40,
+          "position": 17,
+          "rdvi": 40,
+          "root_domain_gmb_bl": 0,
+          "title": "Vêtements musulmane: Abaya, Jilbab, Djellaba, Hijab",
+          "url": "https://www.nabira.fr/"
+        },
+        {
+          "description": "Découvrez la collection Muslim Tendance Parisienne de mode modeste et élégante. Jilbab, abaya, foulards, khimar et accessoires inspirés par Paris.",
+          "domain_gmb_bl": 0,
+          "dvi": 9,
+          "position": 18,
+          "rdvi": 9,
+          "root_domain_gmb_bl": 0,
+          "title": "Muslim Tendance Parisienne — Mode Modeste Élégante",
+          "url": "https://muslimtendanceparisienne.com/"
+        },
+        {
+          "description": "SET ABAYA HAYA ... Set Abaya HAYA composé d'un kimono, d'une sous-abaya sans manches et d'une ceinture, en tissu fluide, doux et opaque. Élégant et confortable.",
+          "domain_gmb_bl": 0,
+          "dvi": 24,
+          "position": 19,
+          "rdvi": 24,
+          "root_domain_gmb_bl": 0,
+          "title": "Diam Boutique - Boutique de vêtements pour la femme ...",
+          "url": "https://diamboutique.com/"
+        },
+        {
+          "description": "Mon Hijab MODEST : Hijab, Khimar, Abaya, Kimono, Accessoires. Liquid jersey premium - chocolat foncé. MON HIJAB MODEST co. €9,99. Quick view.",
+          "domain_gmb_bl": 0,
+          "dvi": 36,
+          "position": 20,
+          "rdvi": 36,
+          "root_domain_gmb_bl": 1,
+          "title": "Hijabs et abayas pas cher pour femme musulmane | Mon ...",
+          "url": "https://www.monhijabmodest.com/"
+        },
+        {
+          "description": "2 sept. 2020 - Découvrez le tableau \"tenue hijab classe\" de Maïmouna Coly sur Pinterest. Voir plus d'idées sur le thème mode femme musulmane, mode musulmane ...",
+          "domain_gmb_bl": 6,
+          "dvi": 66,
+          "position": 21,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "74 idées de Tenue hijab classe | mode femme musulmane ...",
+          "url": "https://www.pinterest.com/colymayna/tenue-hijab-classe/"
+        },
+        {
+          "description": "Confortable, la robe abaya convient parfaitement à celles qui adoptent le style modest fashion tout en portant le hijab. Notre boutique en ligne propose une ...",
+          "domain_gmb_bl": 0,
+          "dvi": 33,
+          "position": 22,
+          "rdvi": 33,
+          "root_domain_gmb_bl": 0,
+          "title": "Prêt à porter - Mon Hijab Pas Cher - HIJAB ABAYA QAMIS",
+          "url": "https://www.monhijabpascher.com/categorie-produit/abaya-2/"
+        },
+        {
+          "description": "NOUS SOUTENIR : https://bit.ly/RejoindreVAPlus Vous êtes une entreprise et souhaitez être partenaire d'une de nos vidéos ?",
+          "domain_gmb_bl": 630,
+          "dvi": 77,
+          "position": 23,
+          "rdvi": 77,
+          "root_domain_gmb_bl": 848,
+          "title": "Islamic veil and inclusivity on the agenda of Modest ...",
+          "url": "https://www.youtube.com/shorts/vSwR2sljQ8g"
+        },
+        {
+          "description": "Shop modest Islamic apparel at East Essence—offering high-quality abayas, jilbabs, hijabs, men's thobes, and kids' uniforms. Enjoy affordable prices, custom ...",
+          "domain_gmb_bl": 0,
+          "dvi": 1,
+          "position": 24,
+          "rdvi": 1,
+          "root_domain_gmb_bl": 0,
+          "title": "East Essence – Modest & Stylish Islamic Clothing for Men ...",
+          "url": "https://eastessence.com/"
+        },
+        {
+          "description": "Discover the latest hijab fashion and modest women's dresses online at Modanisa.com, with great prices and a return guarantee.",
+          "domain_gmb_bl": 0,
+          "dvi": 37,
+          "position": 25,
+          "rdvi": 42,
+          "root_domain_gmb_bl": 0,
+          "title": "Modanisa Hijab Fashion & Modest Style Clothing: Jilbabs, Hijabs ...",
+          "url": "https://m.modanisa.com/fr/"
+        },
+        {
+          "description": "Discover the perfect level of modesty and elegance without compromise! Shop timeless modest clothing, abayas, and hijabs online or visit our store today.",
+          "domain_gmb_bl": 0,
+          "dvi": 4,
+          "position": 26,
+          "rdvi": 4,
+          "root_domain_gmb_bl": 0,
+          "title": "Urban Modesty: Modest Clothing, Dresses, Abayas, and Hijabs",
+          "url": "https://urbanmodesty.com/"
+        },
+        {
+          "description": "Vous pouvez porter en dessous une robe longue été, et associer la Abaya ouverte ou un cardigan,avec un pantalon ample ainsi que le hijab très léger fourni ...",
+          "domain_gmb_bl": 1,
+          "dvi": 50,
+          "position": 27,
+          "rdvi": 50,
+          "root_domain_gmb_bl": 1,
+          "title": "Printemps été femme musulmane femme voilée",
+          "url": "https://neyssa-shop.com/fr/118-printemps-ete-femme-musulmane-femme-voilee"
+        },
+        {
+          "description": "Dec 25, 2025 - Explore Nai Adil's board \"Modest Islamic Clothing\" on Pinterest. See more ideas about khimar outfits aesthetic, khimar outfits, ...",
+          "domain_gmb_bl": 6,
+          "dvi": 66,
+          "position": 28,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "730 Modest Islamic Clothing ideas - Pinterest",
+          "url": "https://www.pinterest.com/zawjahazim/modest-islamic-clothing/"
+        },
+        {
+          "description": "22 nov. 2020 - Découvrez le tableau \"Mode islamique\" de عفيفة مقني sur Pinterest. Voir plus d'idées sur le thème mode islamique, mode, mode femme.",
+          "domain_gmb_bl": 6,
+          "dvi": 66,
+          "position": 29,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "30 idées de Mode islamique",
+          "url": "https://www.pinterest.com/afifamakni/mode-islamique/"
+        },
+        {
+          "description": "Beautiful abayas, hijabs, modest dresses & more for women who never compromise on style. 10000+ five-star reviews, free shipping $75+.",
+          "domain_gmb_bl": 0,
+          "dvi": 5,
+          "position": 30,
+          "rdvi": 5,
+          "root_domain_gmb_bl": 0,
+          "title": "Kabayare Fashion: Modest Islamic Clothing, Abayas & Hijabs",
+          "url": "https://www.kabayarefashion.com/"
+        },
+        {
+          "description": "Sunnah Style is an Islamic clothing company specializing in modest abaya, hijab, khimar, niqab, jilbab and thobe styles.",
+          "domain_gmb_bl": 0,
+          "dvi": 5,
+          "position": 31,
+          "rdvi": 5,
+          "root_domain_gmb_bl": 0,
+          "title": "Modest Islamic Clothing by Sunnah Style",
+          "url": "https://sunnahstyle.com/"
+        },
+        {
+          "description": "De mode hidjab à mode femme musulmane, trouvez ce que vous cherchez sur Pinterest !",
+          "domain_gmb_bl": 6,
+          "dvi": 66,
+          "position": 32,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "Découvrez 74 idées Mode hijab",
+          "url": "https://www.pinterest.com/mejrisami2/mode-hijab/"
+        },
+        {
+          "description": "Printed Dresses · Ribbed Dresses · Hijab Accessories · SALE. Navigation. Modern Hijabi. Newsletter 0. Get 10% off. Get promotions, new products and sales, ...",
+          "domain_gmb_bl": 0,
+          "dvi": 1,
+          "position": 33,
+          "rdvi": 1,
+          "root_domain_gmb_bl": 0,
+          "title": "Modern Hijabi",
+          "url": "https://www.modernhijabi.com/"
+        },
+        {
+          "description": "Parfois orthographié djilbab ou jilbeb, ce terme désigne une parure féminine ample composé d'une longue robe capuchée pour se couvrir le corps et la tête. La ...",
+          "domain_gmb_bl": 0,
+          "dvi": 28,
+          "position": 34,
+          "rdvi": 29,
+          "root_domain_gmb_bl": 0,
+          "title": "Jilbab | le vêtement de la femme musulmane",
+          "url": "https://www.almoultazimoun.com/fr/151-jilbab-hijab-jilbeb"
+        },
+        {
+          "description": "Share your videos with friends, family, and the world.",
+          "domain_gmb_bl": 630,
+          "dvi": 77,
+          "position": 35,
+          "rdvi": 77,
+          "root_domain_gmb_bl": 848,
+          "title": "YouTube",
+          "url": "https://www.youtube.com/watch?v=r2qQ8edSyks"
+        },
+        {
+          "description": "Que ce soit pour le travail, les sorties, les événements ou le quotidien, notre prêt-à-porter mastour permet de composer des tenues adaptées à chaque moment de ...",
+          "domain_gmb_bl": 0,
+          "dvi": 38,
+          "position": 36,
+          "rdvi": 38,
+          "root_domain_gmb_bl": 1,
+          "title": "Prêt à porter - Chic & Modesty",
+          "url": "https://chicandmodesty.com/collections/pret-a-porter"
+        },
+        {
+          "description": "SPRING VOGUE · Pashmina Abayas · VOGUE ABAYAS · VOGUE ABAYAS · Velvet Abayas · INNER SLIPS · Keffiyeh Collection · Hijabs.",
+          "domain_gmb_bl": 0,
+          "dvi": 1,
+          "position": 37,
+          "rdvi": 1,
+          "root_domain_gmb_bl": 0,
+          "title": "themuslimcloset",
+          "url": "https://themuslimcloset.com/"
+        },
+        {
+          "description": "Hijab ; Abaya Pattern · Female Clothes Outfits ; Abaya modası | Hayalimdeki düğün, Islami giyim, Abaya tarzı · Brown Abaya Outfit · Linen Abaya Outfit ; Tesettür ...",
+          "domain_gmb_bl": 6,
+          "dvi": 66,
+          "position": 38,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "Découvrez 340 idées de Hijab et demode femme voilée en ...",
+          "url": "https://www.pinterest.com/asmaew/hijab/"
+        },
+        {
+          "description": "17 avr. 2023 - Découvrez le tableau \"Mode hijab\" de Alhora sur Pinterest. Voir plus d'idées sur le thème femme musulmane, mode femme musulmane, ...",
+          "domain_gmb_bl": 6,
+          "dvi": 66,
+          "position": 39,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "370 idées de Mode hijab",
+          "url": "https://www.pinterest.com/tofitanit/mode-hijab/"
+        },
+        {
+          "description": "Retrouvez toutes vos modèles favoris sur notre site ! Jilbeb à partir de 42,90€ Khimar à partir de 25,90€ Abaya à partir de 34,90€ Tunique à partir de 24 ...",
+          "domain_gmb_bl": 0,
+          "dvi": 26,
+          "position": 40,
+          "rdvi": 26,
+          "root_domain_gmb_bl": 0,
+          "title": "A Y A D A - Pudeur et élégance – AYADA",
+          "url": "https://ayada.fr/"
+        },
+        {
+          "description": "Buy 3 Hijabs, Get cheapest free — MIX & MATCH ALL STYLES. AUTO-APPLIED AT CHECKOUT. HAWAA Clothing Navigation ...",
+          "domain_gmb_bl": 0,
+          "dvi": 10,
+          "position": 41,
+          "rdvi": 10,
+          "root_domain_gmb_bl": 0,
+          "title": "Products",
+          "url": "https://www.hawaaclothing.com/collections/all"
+        },
+        {
+          "description": "Hijab Tutorial · Styles De Foulard ; Robe longue femme musulmane, robe longue pas cher - Neyssa Shop · Mode Femme Classe ; OUMMI MUSLIM vous présente son nouveau ...",
+          "domain_gmb_bl": 5,
+          "dvi": 72,
+          "position": 42,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "250 idées de Hijabi outfit | mode femme musulmane, mode ...",
+          "url": "https://fr.pinterest.com/bamidelesadia/hijabi-outfit/"
+        },
+        {
+          "description": "Découvre nos vêtements modestes dans la catégorie la plus dynamique de notre boutique. Tu y trouveras toutes nos dernières nouveautés, fraîchement ajoutées pour ...",
+          "domain_gmb_bl": 0,
+          "dvi": 35,
+          "position": 43,
+          "rdvi": 35,
+          "root_domain_gmb_bl": 0,
+          "title": "Vêtement modeste tendance – Les nouveautés à ne pas ...",
+          "url": "https://oummimuslim.com/collections/nouveautes"
+        },
+        {
+          "description": "De mode femme musulmane à mode femme voilée, trouvez ce que vous cherchez sur Pinterest ! ... Tenue pull à capuche | Tenue pour l'université, Vêtements modestes, ...",
+          "domain_gmb_bl": 6,
+          "dvi": 66,
+          "position": 44,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "Découvrez 900+ idées Hijab 。。。 | mode femme ...",
+          "url": "https://www.pinterest.com/me168801119/hijab/"
+        },
+        {
+          "description": "Welkom bij Islamitischekleding.nl – dé webshop voor stijlvolle en bescheiden modest fashion. Ontdek onze ruime collectie islamitische kleding voor dames, ...",
+          "domain_gmb_bl": 0,
+          "dvi": 1,
+          "position": 45,
+          "rdvi": 1,
+          "root_domain_gmb_bl": 0,
+          "title": "islamitischekleding.nl: Het Modest Fashion Platform van ...",
+          "url": "https://islamitischekleding.nl/"
+        },
+        {
+          "description": "Modèles de robe hijab avec une variété de couleurs chez Modanisa. Cliquez pour des prix abordables des robes hijab qui reflèteront votre style!",
+          "domain_gmb_bl": 0,
+          "dvi": 37,
+          "position": 46,
+          "rdvi": 42,
+          "root_domain_gmb_bl": 0,
+          "title": "Robe Hijab - Modanisa",
+          "url": "https://m.modanisa.com/fr/robe.htm"
+        }
+      ],
+      "serp_date": "2026-06-16"
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "collected_at": "2026-08-29T16:42:36.073428+00:00",
+  "duration_ms": 95130,
+  "endpoint": "/keywords/overview",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "keyword": "mode islamique",
+    "lang": "fr",
+    "requested_data": [
+      "keyword_match",
+      "related_search",
+      "related_question",
+      "similar_category",
+      "similar_serp",
+      "top_sites",
+      "similar_highlight",
+      "categories",
+      "synonyms",
+      "metrics",
+      "volume_history",
+      "serp"
+    ]
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-overview-a8968d75bb93.json",
+  "raw_sha256": "a5aaada389faef37eaeecb73b708c03de9f287e83d33884b096f5767b750c61b",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

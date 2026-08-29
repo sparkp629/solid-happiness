@@ -1,0 +1,21 @@
+{
+  "collected_at": "2026-08-29T16:43:09.773380+00:00",
+  "duration_ms": 7865,
+  "endpoint": "/keywords/related",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "exact_match": false,
+    "keyword": "mode islamique",
+    "lineCount": 100,
+    "order": "desc",
+    "order_by": "volume",
+    "page": 1
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-related-1740ee2b0ca8.json",
+  "raw_sha256": "d171f1cfd96996dad32c7b4e6f49e48d04b60efc7fa011e8f35b0dd6a90a28cd",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

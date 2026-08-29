@@ -1,0 +1,3 @@
+id,topic,higher_priority_source,lower_priority_source,resolution,status
+CONFLICT-001,Nomenclature originale et clarifiée,5 bulldozer et variantes.md,2bulldozer-ismcouture.md#L173-L432,Utiliser le fichier 5 comme nomenclature; conserver la référence au bloc source.,DECISION_HUMAINE_CONFIRMEE
+CONFLICT-002,"Discrétion, visibilité, appartenance et luxe",Task.md,Matière brute ismcouture.txt,Séparer les promesses et les tester; ne pas les fusionner par défaut.,A_TESTER_PAR_DONNEES

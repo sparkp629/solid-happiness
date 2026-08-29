@@ -1,0 +1,9 @@
+page_id,segment,intent,promise,vehicle,cta,single_dominant_path
+HOME,Navigation multi-segments,Trouver rapidement la famille pertinente,Trouver le chemin pertinent sans parcourir tout le catalogue,"Trois choix clairs : Femme, Homme, Guides",Choisir un univers,YES
+PILLAR-F,PA-1 puis SA-1,Découvrir et comparer les options,Comprendre les différences et choisir une direction,Guide par usage puis comparaison abaya/jilbab/khimar,Comparer les trois catégories,YES
+CAT-ABAYA,PR-1,Définition + exploration commerciale,Présenter clairement la catégorie et les modèles disponibles,"Définition courte, critères et catalogue documenté",Voir les modèles documentés,YES
+CAT-JILBAB,PR-2,"Comparer 1/2 pièces, coupe et matière",Rendre visibles les différences vérifiables,Comparateur de caractéristiques,Comparer puis voir les modèles,YES
+CAT-KHIMAR,PR-2,Comparer configurations khimar,Expliquer les différences avant consultation des modèles,Comparateur de configurations,Comparer puis voir les modèles,YES
+PILLAR-H,SA-2,Comparer deux familles homme,Distinguer les familles avant de choisir une catégorie,Guide d’orientation par usage et caractéristiques,Comparer qamis et djellaba,YES
+CAT-QAMIS,PR-3,Définition + catégorie commerciale,Présenter la catégorie sans surpromesse,"Définition, guide de coupe et catalogue documenté",Voir les qamis documentés,YES
+CAT-DJELLABA,PR-3,Catégorie transactionnelle,Présenter les modèles disponibles avec leurs caractéristiques,Filtres et fiches factuelles,Voir les djellabas documentées,YES

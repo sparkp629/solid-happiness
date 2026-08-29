@@ -1,0 +1,12 @@
+{
+  "gate": 5,
+  "status": "PASSED_TECHNICAL",
+  "human_approval": "NOT_REQUIRED",
+  "brief_count": 8,
+  "coherent_brief_count": 8,
+  "bofu_blocked_count": 5,
+  "blocking_errors": [],
+  "warnings": [
+    "Les briefs BOFU restent explicitement bloqués jusqu’aux preuves produit."
+  ]
+}

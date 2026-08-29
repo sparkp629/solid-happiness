@@ -1,0 +1,22 @@
+{
+  "collected_at": "2026-08-29T17:01:37.125160+00:00",
+  "duration_ms": 4565,
+  "endpoint": "/keywords/questions",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "exact_match": false,
+    "keep_only_paa": false,
+    "keyword": "jilbab",
+    "lineCount": 100,
+    "order": "desc",
+    "order_by": "volume",
+    "page": 1
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-questions-be35845d219f.json",
+  "raw_sha256": "1066479743d5566b7d076d8826efc6ef1160d449136dba2c3283d574c13f7c0c",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

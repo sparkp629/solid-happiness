@@ -1,0 +1,5 @@
+id,dependency,required_for,status,owner
+MISS-001,URLs marque/produits/concurrents,Portes 1-2,INFORMATION_MANQUANTE,Commanditaire
+MISS-002,"Catalogue, coûts, marges, stocks, capacité, délais, retours, garanties",Porte 1 et BOFU,INFORMATION_MANQUANTE,Commerçant
+MISS-003,Liste fermée de sources religieuses autorisées,Revue religieuse,INFORMATION_MANQUANTE,Commanditaire
+MISS-004,Droits et consentements des fichiers uploads,Usage probatoire/publication,INFORMATION_MANQUANTE,Commanditaire

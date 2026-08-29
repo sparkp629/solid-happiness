@@ -1,0 +1,42 @@
+{
+  "gate": 1,
+  "status": "DEFERRED_BY_HUMAN_FOR_SEO_ONLY",
+  "human_approval": "SCOPED_DECISION_RECORDED",
+  "generated_at": "2026-08-29T16:37:40.708741+00:00",
+  "blocking_errors": [
+    "catalog.sku",
+    "catalog.price",
+    "economics.margin",
+    "operations.stock",
+    "operations.capacity",
+    "operations.delays",
+    "policies.returns",
+    "policies.guarantee",
+    "proofs.commercial"
+  ],
+  "missing_fact_count": 9,
+  "unproven_claim_count": 8,
+  "upload_count": 101,
+  "qualified_proof_count": 0,
+  "seo_analysis_allowed": true,
+  "bofu_content_allowed": false,
+  "human_decision": {
+    "decision": "DEFER_PRODUCT_INFORMATION_FOR_SEO",
+    "decided_at": "2026-08-29T16:37:22Z",
+    "decided_by": "Affilié Ismcouture et interlocuteur du commerçant",
+    "statement": "Continuons sans la partie 1 qui concerne les informations des produits du commerçant.",
+    "scope": "Autorise la poursuite de l'analyse SEO France et des hypothèses de segmentation sans catalogue, coûts, marges, stocks, capacité, délais ni garanties.",
+    "limitations": [
+      "Aucun contenu BOFU ni offre finale ne peut être validé.",
+      "Aucun claim de qualité, matière, prix, marge, stock, délai, garantie ou urgence ne devient prouvé.",
+      "Les décisions commerciales dépendantes des produits restent bloquées jusqu'à réception des informations commerçant.",
+      "Les segments et architectures issus du SEO restent provisoires lorsqu'ils dépendent de l'offre réelle."
+    ],
+    "other_confirmed_context": {
+      "official_site": "https://ismcouture.com",
+      "instagram": "https://www.instagram.com/ismcouture/",
+      "approver_role": "Affilié Ismcouture",
+      "uploads_analysis_authorized": true
+    }
+  }
+}

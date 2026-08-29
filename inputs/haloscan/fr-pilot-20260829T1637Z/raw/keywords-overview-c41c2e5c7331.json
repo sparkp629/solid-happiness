@@ -1,0 +1,553 @@
+{
+  "ads_metrics": {
+    "competition": 1,
+    "cpc": 0.35,
+    "impressions": 18253,
+    "keyword_id": 108202321,
+    "provider_id": 1,
+    "search_date": "2026-07-11",
+    "volume": 8100
+  },
+  "errors": [],
+  "keyword": "djellaba homme",
+  "seo_metrics": {
+    "allintitle_count": 14400,
+    "keyword_count": 1065,
+    "keyword_visibility_index": 24.42,
+    "kgr": 4.11,
+    "results_count": 80900,
+    "volume": 3500
+  },
+  "serp": {
+    "failure_reason": null,
+    "keyword": "djellaba homme",
+    "response_code": null,
+    "response_time": "3.653 secs",
+    "result_count": 52,
+    "results": {
+      "serp": [
+        {
+          "description": "Choisissez parmi une sélection de djellabas pour homme avec des modèles brodés, boutonnés ou à fermeture zippée, adaptés à différentes occasions et ...",
+          "domain_gmb_bl": 5527,
+          "dvi": 75,
+          "position": 1,
+          "rdvi": 75,
+          "root_domain_gmb_bl": 5544,
+          "title": "Amazon.fr : Djellaba Homme",
+          "url": "https://www.amazon.fr/djellaba-homme/s?k=djellaba+homme"
+        },
+        {
+          "description": "La djellaba est une longue robe à capuche et à manches longues. Elle est généralement ample, ce qui la rend confortable à porter. L'une de ses caractéristiques ...",
+          "domain_gmb_bl": 0,
+          "dvi": 35,
+          "position": 2,
+          "rdvi": 35,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba Homme Marocaine",
+          "url": "https://www.jabador.com/boutique/djellaba-homme/"
+        },
+        {
+          "description": "Prix 39,90 €. Djellaba Hiver Modèle Cachemire Origine Maroc Tissu très épais pour l'hiver Modèle avec capuche Fente sur le coté pour accéder à poche du ...",
+          "domain_gmb_bl": 0,
+          "dvi": 39,
+          "position": 3,
+          "rdvi": 39,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellaba homme | Découvrez tous nos djelabas marocaine en un clic",
+          "url": "https://www.my-qamis.com/fr/16-djellaba-gandoura"
+        },
+        {
+          "description": "Lorsqu'on évoque la djellaba homme, beaucoup imaginent immédiatement une longue robe traditionnelle à capuche portée dans les pays du Maghreb. Pourtant, ...",
+          "domain_gmb_bl": 1,
+          "dvi": 41,
+          "position": 4,
+          "rdvi": 41,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellaba Homme : Découvrez les Différences entre Maroc, Algérie et ...",
+          "url": "https://www.orientaldiscount.net/content/169-djellaba-homme-decouvrez-les-differences-entre-maroc-algerie-et-moyen-orient"
+        },
+        {
+          "description": "Réalisée à partir d'un mélange de coton et de cachemire, elle est particulièrement douce et confortable. C'est la djellaba de mi-saison par excellence, parfaite ...",
+          "domain_gmb_bl": 2,
+          "dvi": 36,
+          "position": 5,
+          "rdvi": 36,
+          "root_domain_gmb_bl": 2,
+          "title": "Jellaba Homme Marocaine | Djellaba Artisanale",
+          "url": "https://mudaparis.fr/collections/jellaba"
+        },
+        {
+          "description": "Le mot vient de \"jilbab\" en arabe, qui désigne un vêtement ample et drapé. À l'origine réservée aux notables, la djellaba homme a fini par devenir ...",
+          "domain_gmb_bl": 0,
+          "dvi": 23,
+          "position": 6,
+          "rdvi": 23,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba marocaine masculine | Broderies fines pour homme",
+          "url": "https://www.o-qamis.com/fr/16-djellaba-gandoura"
+        },
+        {
+          "description": "... homme, jabador homme, jelaba homme ... Mlifa Moroccan Djellaba style, kaftan #abaya #abayastyle #jelaba #djellaba ...",
+          "domain_gmb_bl": 6,
+          "dvi": 66,
+          "position": 7,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "34 idées de Jellaba marocaine homme",
+          "url": "https://www.pinterest.com/samahasalam1/jellaba-marocaine-homme/"
+        },
+        {
+          "description": "Djellaba Homme élégante en coton, laine ou soie, pour quotidien et cérémonies. Livraison internationale par Jabador Maroc.",
+          "domain_gmb_bl": 0,
+          "dvi": 29,
+          "position": 8,
+          "rdvi": 29,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba Homme premium",
+          "url": "https://www.jabadormaroc.com/store/djellaba"
+        },
+        {
+          "description": "Djellaba kandora marocaine confortable jaune, douce, élégante, parfaite pour un usage quotidien ... Peut inclure: Un patron de couture pour une tunique longue et ...",
+          "domain_gmb_bl": 844,
+          "dvi": 61,
+          "position": 9,
+          "rdvi": 61,
+          "root_domain_gmb_bl": 1340,
+          "title": "Djellaba homme - Etsy France",
+          "url": "https://www.etsy.com/fr/market/djellaba_homme"
+        },
+        {
+          "description": "Djellabas pour homme confectionnées au Maroc : mlifa d'hiver, tissus légers d'été. Coupe traditionnelle, finitions soignées. Livraison rapide en France.",
+          "domain_gmb_bl": 0,
+          "dvi": 29,
+          "position": 10,
+          "rdvi": 29,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba Homme – Djellaba Marocaine Traditionnelle",
+          "url": "https://www.my-jabador.com/fr/categorie-produit/djellaba/"
+        },
+        {
+          "description": "Chaque djellaba pour homme que propose HindBoutik est fabriquée à la main par des artisans marocains. Les matériaux utilisés sont de grande qualité et ...",
+          "domain_gmb_bl": 0,
+          "dvi": 40,
+          "position": 11,
+          "rdvi": 40,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellaba homme | Vêtement traditionnel marocain",
+          "url": "https://hindboutik.com/homme/djellabas-homme/"
+        },
+        {
+          "description": "Djellaba unie en Mlifa · Homme. 890,00 DH. Djellaba en Mlifa unie, avec finitions en Sfifa et Aakad. Djellaba Homme – Élégance Moderne du Maroc - Kounouz.",
+          "domain_gmb_bl": 0,
+          "dvi": 23,
+          "position": 12,
+          "rdvi": 23,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba Marocaine pour Homme - Voir Toute la Collection en Ligne",
+          "url": "https://www.kounouz.ma/fr/20-djellaba-homme"
+        },
+        {
+          "description": "Découvrez la djellaba marocaine homme, un vêtement alliant confort et style. Explorez son histoire, ses caractéristiques et les conseils d'entretien.",
+          "domain_gmb_bl": 0,
+          "dvi": 28,
+          "position": 13,
+          "rdvi": 28,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba marocaine homme | Allier tradition et ...",
+          "url": "https://www.mon-qamis-homme.com/fr/80-djellaba-homme"
+        },
+        {
+          "description": "La djellaba marocaine pour homme est un vêtement traditionnel qui suscite toujours autant d'intérêt notamment grâce à sa coupe élégante, son confort inégalé et ...",
+          "domain_gmb_bl": 1,
+          "dvi": 39,
+          "position": 14,
+          "rdvi": 39,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellaba homme | Le qamis marocain par excellence - Sounnah Store",
+          "url": "https://sounnahstore.com/fr/221-djellaba-homme"
+        },
+        {
+          "description": "La djellaba est un vêtement traditionnel marocain, généralement fabriqué à partir de tissus de haute qualité. Elle se distingue par sa coupe ample et ses ...",
+          "domain_gmb_bl": 1,
+          "dvi": 50,
+          "position": 15,
+          "rdvi": 50,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellaba Homme - jellaba pour homme de la marque ...",
+          "url": "https://neyssa-shop.com/fr/340-djellaba-homme"
+        },
+        {
+          "description": "Coupe, capuche et manches. La djellaba homme est pensée pour le confort avant tout. Sa coupe bien large permet de bouger sans contrainte et laisse passer l'air, ...",
+          "domain_gmb_bl": 0,
+          "dvi": 43,
+          "position": 16,
+          "rdvi": 43,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba homme - Anaaz Store",
+          "url": "https://www.anaaz.store/product-category/homme/djellaba-homme/"
+        },
+        {
+          "description": "La djellaba homme est sans conteste le vêtement traditionnel masculin le plus emblématique du Maroc. Cette longue robe à capuche, aux lignes épurées et à ...",
+          "domain_gmb_bl": 0,
+          "dvi": 17,
+          "position": 17,
+          "rdvi": 17,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba Homme | Boutique spécialisée dans la vente de ...",
+          "url": "https://www.djellaba-homme.fr/fr/"
+        },
+        {
+          "description": "Typique des pays d'Afrique du Nord, la djellaba homme est un vêtement esthétique et confortable qui peut se porter dans diverses situations.",
+          "domain_gmb_bl": 57,
+          "dvi": 66,
+          "position": 18,
+          "rdvi": 67,
+          "root_domain_gmb_bl": 58,
+          "title": "Djellaba homme",
+          "url": "https://www.cdiscount.com/pret-a-porter/vetements-homme/djellaba-homme/l-1130110.html"
+        },
+        {
+          "description": "Les plus belles djellabas marocaines pour homme sont sur notre site, avec un choix de coupes et de tissus, c'est un vêtement emblématique de la culture ...",
+          "domain_gmb_bl": 0,
+          "dvi": 26,
+          "position": 19,
+          "rdvi": 26,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba Homme",
+          "url": "https://orientale-store.fr/collections/djellaba-homme"
+        },
+        {
+          "description": "Prix 39,90 €. Djellaba Hiver Modèle Mlifa Origine Maroc Tissu très épais pour l'hiver Modèle avec capuche Fente sur le coté pour accéder à poche du pantalon.",
+          "domain_gmb_bl": 1,
+          "dvi": 36,
+          "position": 20,
+          "rdvi": 36,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellaba homme | Achat de gandoura marocaine",
+          "url": "https://www.librairie-le-savoir.com/433-djellaba-homme"
+        },
+        {
+          "description": "Des tenues traditionnelles marocaines pour hommes confectionnées avec le plus grand soin par des artisans marocains, au savoir ancestral.",
+          "domain_gmb_bl": 2,
+          "dvi": 36,
+          "position": 21,
+          "rdvi": 36,
+          "root_domain_gmb_bl": 2,
+          "title": "Tenues traditionnelles marocaines pour hommes | Muda Paris ...",
+          "url": "https://mudaparis.fr/"
+        },
+        {
+          "description": "Djellaba « H » Fouad -23 Uni ... Livraison offerte dès 149,99€ d'achat en France , en Espagne et en Belgique. Payez en 4 fois avec PayPal.",
+          "domain_gmb_bl": 0,
+          "dvi": 26,
+          "position": 22,
+          "rdvi": 26,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellabas",
+          "url": "https://saphircaftan.com/djellabas-hommes/"
+        },
+        {
+          "description": "La djellaba est une tenue traditionnelle du Maghreb, retrouvez une collection de djellaba homme alliant confort et qualité de tissu haut de gamme.",
+          "domain_gmb_bl": 0,
+          "dvi": 31,
+          "position": 23,
+          "rdvi": 31,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba Homme - Elégance et confort Islamique",
+          "url": "https://www.custom-qamis.com/fr/35-djellaba"
+        },
+        {
+          "description": "Nos collections. Les MUST-HAVE... djellaba homme marocaine. Djellaba. Shop · jabador homme. Jabador. Shop · gandoura homme marocaine. Gandoura. Shop. jabador ...",
+          "domain_gmb_bl": 0,
+          "dvi": 35,
+          "position": 24,
+          "rdvi": 35,
+          "root_domain_gmb_bl": 0,
+          "title": "Jabador, Gandoura et Djellaba Marocaine",
+          "url": "https://www.jabador.com/"
+        },
+        {
+          "description": "Achetez notre sélection de djellaba pour hommes pour une qualité et un style haut de gamme. Trouvez des designs luxueux, décontractés et brodés, ...",
+          "domain_gmb_bl": 1,
+          "dvi": 47,
+          "position": 25,
+          "rdvi": 48,
+          "root_domain_gmb_bl": 2,
+          "title": "Djellaba homme de qualité supérieure - Kaftans et Thobes ...",
+          "url": "https://french.alibaba.com/g/djellaba-men.html"
+        },
+        {
+          "description": "La djellaba homme est un symbole fort de l'élégance orientale. Intemporelle et confortable, elle s'adapte à tous les styles et toutes les générations. Chez ...",
+          "domain_gmb_bl": 0,
+          "dvi": 38,
+          "position": 26,
+          "rdvi": 38,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba Homme – Tradition Moderne et Élégance",
+          "url": "https://caftaniaparis.com/collections/djellaba-homme"
+        },
+        {
+          "description": "Photo about Fes maroc. 10 octobre 2021. homme principal dans le vêtement traditionnel marocain et chapeau marchant avec bâton dans l'allée.",
+          "domain_gmb_bl": 0,
+          "dvi": 56,
+          "position": 27,
+          "rdvi": 56,
+          "root_domain_gmb_bl": 1,
+          "title": "Homme principal dans le djellaba marocain traditionnel et ...",
+          "url": "https://fr.dreamstime.com/homme-principal-djellaba-marocain-traditionnel-chapeau-marchant-rue-fes-maroc-octobre-v%C3%AAtement-b%C3%A2ton-l-all%C3%A9e-image237897997"
+        },
+        {
+          "description": "Désignation, Djellaba Homme à Col Brodé ; Style, Moyen-Orient / Saoudien ; Coupe, Droite et fluide ; Encolure, Col mao avec broderies délicates ; Entretien, Lavage ...",
+          "domain_gmb_bl": 1,
+          "dvi": 42,
+          "position": 28,
+          "rdvi": 42,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellaba homme à col brodé, le caftan traditionnel pour la ...",
+          "url": "https://www.restaurantlacharrue.fr/items/djellaba-homme-col-brod-le-caftan-traditionnel-pour-la-prire-et-le-quotidien--s3-AB0GPW9YYZ7"
+        },
+        {
+          "description": "Confectionné avec des manches courtes beiges lisses et un textile rayé de couleur unie beige, ce qamis se distingue par son encolure élégante et ses boutons.",
+          "domain_gmb_bl": 0,
+          "dvi": 34,
+          "position": 29,
+          "rdvi": 34,
+          "root_domain_gmb_bl": 0,
+          "title": "Gandoura homme marocaine djellaba",
+          "url": "https://www.ethnikka.fr/djellaba-et-qamis/5707-djellaba-homme-marocaine.html"
+        },
+        {
+          "description": "Djellaba marocaine pour homme est un vêtement marocain classique et typique. ... Elle était portée par les hommes en Afrique du Nord, en particulier lorsque les ...",
+          "domain_gmb_bl": 0,
+          "dvi": 28,
+          "position": 30,
+          "rdvi": 28,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba homme - ROBE ORIENTALE",
+          "url": "https://robe-arabe.com/collection/djellaba/djellaba-homme/"
+        },
+        {
+          "description": "Djellaba Marocaine pour Homme - Cette Djellaba homme à capuche, provenant directement du Maroc, a été conçue pour répondre aux besoins de la période ...",
+          "domain_gmb_bl": 224,
+          "dvi": 60,
+          "position": 31,
+          "rdvi": 60,
+          "root_domain_gmb_bl": 228,
+          "title": "Djellaba Marocaine pour Homme",
+          "url": "https://www.vinted.fr/items/7847196634-djellaba-marocaine-pour-homme"
+        },
+        {
+          "description": "Découvrez les meilleures idées et sources d'inspiration de Pinterest pour Djellaba homme moderne. Trouvez l'inspiration et essayez de nouvelles choses.",
+          "domain_gmb_bl": 5,
+          "dvi": 72,
+          "position": 32,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "Djellaba Homme Moderne - Pinterest",
+          "url": "https://fr.pinterest.com/ideas/djellaba-homme-moderne/912744940612/"
+        },
+        {
+          "description": "La djellaba homme marocaine, symbole de la richesse culturelle maghrébine. La garde-robe du marocain lambda ne se limite pas à la djellaba homme marocaine.",
+          "domain_gmb_bl": 1,
+          "dvi": 25,
+          "position": 33,
+          "rdvi": 25,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellaba homme I La tenue marocaine ...",
+          "url": "https://www.ma-boutique-musulmane.com/177-djellaba-homme-marocaine"
+        },
+        {
+          "description": "Homme Beige Rayé Marocain Capuche Manches Longues Coton Thobe Juba Djellaba. EUR 81,41 EUR 74,09 Achat immédiat. Voir Détails",
+          "domain_gmb_bl": 0,
+          "dvi": 46,
+          "position": 34,
+          "rdvi": 46,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba Homme Coton À VENDRE!",
+          "url": "https://picclick.fr/Popular/djellaba-homme-coton"
+        },
+        {
+          "description": "La djellaba marocaine homme capuche est très élégante. Les boutons qui se trouvent sur la poitrine ainsi que la capuche lui apporte un touché d'originalité.",
+          "domain_gmb_bl": 0,
+          "dvi": 28,
+          "position": 35,
+          "rdvi": 28,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba marocaine homme à capuche | Asourd™",
+          "url": "https://asourd.fr/products/djellaba-marocaine-homme-capuche/"
+        },
+        {
+          "description": "Notre djellaba homme avec capuche résout ce problème en proposant une version type sweat de l'abaya classique. Fini les tissus rigides qui serrent ou qui ...",
+          "domain_gmb_bl": 0,
+          "dvi": 28,
+          "position": 36,
+          "rdvi": 28,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba homme avec capuche : le vêtement de prière ...",
+          "url": "https://airplace.app/produits/djellaba-homme-avec-capuche-le-vtement-de-prire-confortable-et-pudique--s3-CB0GMFMWW9T"
+        },
+        {
+          "description": "Imaginez-vous célébrer l'Aïd ou partager un repas de rupture du jeûne entouré de vos proches, vêtu d'une magnifique djellaba blanche pour homme. Ce caftan ...",
+          "domain_gmb_bl": 1,
+          "dvi": 42,
+          "position": 37,
+          "rdvi": 42,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellaba homme pour la prière et les fêtes religieuses en famille",
+          "url": "https://www.restaurantlacharrue.fr/articles/djellaba-homme-pour-la-prire-et-les-ftes-religieuses-en-famille--s3-BB0DFTWSW34"
+        },
+        {
+          "description": "Filtrer723 résultats · Robe magique djellaba Tunisienne bleue · Djellaba bordeaux fait main · BELLE DJELLABA NEUVE GRANDE TAILLE BLEU OUTRE MER ET BRODERIE OR ...",
+          "domain_gmb_bl": 237,
+          "dvi": 59,
+          "position": 38,
+          "rdvi": 59,
+          "root_domain_gmb_bl": 299,
+          "title": "Vêtements traditionnels et vêtements du monde djellabas",
+          "url": "https://www.ebay.fr/b/Vetements-traditionnels-et-vetements-du-monde-djellabas/155240/bn_7015436962"
+        },
+        {
+          "description": "Découvrez les collections My-Jabador : jabadors, caftans, gandouras et djellabas marocains pour homme et enfant, expédiés rapidement depuis la France.",
+          "domain_gmb_bl": 0,
+          "dvi": 29,
+          "position": 39,
+          "rdvi": 29,
+          "root_domain_gmb_bl": 0,
+          "title": "My-Jabador: Jabador, Caftan et Djellaba marocains",
+          "url": "https://www.my-jabador.com/fr/"
+        },
+        {
+          "description": "La boutique de vente Djellaba marocaine hommes offre cette année via ce site une nouvelle collection de Djellaba hommes pas cher, en couleurs et designs variés, ...",
+          "domain_gmb_bl": 5,
+          "dvi": 72,
+          "position": 40,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "Djellaba Homme - Pinterest",
+          "url": "https://fr.pinterest.com/ideas/djellaba-homme/947288762495/"
+        },
+        {
+          "description": "24 oct. 2024 ... Les rayures verticales de cette djellaba marocaine homme à rayure allongent la silhouette et apportent une vraie touche d'élégance sans en faire ...",
+          "domain_gmb_bl": 0,
+          "dvi": 18,
+          "position": 41,
+          "rdvi": 18,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba marocaine homme à rayure - Air d'Orient",
+          "url": "https://airdorient.fr/produit/djellaba-marocaine-homme-a-rayure/"
+        },
+        {
+          "description": "Djellaba Homme Achat Djellaba Marocaine Femme Jellaba Hommes Djellaba Prix Kaftan Djellaba Capuche Homme.",
+          "domain_gmb_bl": 0,
+          "dvi": 29,
+          "position": 42,
+          "rdvi": 29,
+          "root_domain_gmb_bl": 0,
+          "title": "Djellaba Homme Achat Djellaba Marocaine Femme ...",
+          "url": "https://eduvideo.fr/shop/manufacturer-site?&transition=top1890661041890"
+        },
+        {
+          "description": "De nombreux musulmans choisissent le qamis pour effectuer la prière, notamment celle du vendredi ou pendant le mois de Ramadan. Il facilite la concentration ...",
+          "domain_gmb_bl": 1,
+          "dvi": 41,
+          "position": 43,
+          "rdvi": 41,
+          "root_domain_gmb_bl": 1,
+          "title": "Son Impact sur l'Identité Masculine, Entre Tradition et Modernité",
+          "url": "https://www.orientaldiscount.net/content/148-qamis-son-impact-sur-l-identite-masculine-entre-tradition-et-modernite"
+        },
+        {
+          "description": "Djellaba Pour Homme(979) · Jubbah Traditionnel de Qualité Supérieure Vente Directe Usine Dubaï Arabie Saoudite Vêtements Musulmans Bouton Métallique Djellaba ...",
+          "domain_gmb_bl": 1,
+          "dvi": 47,
+          "position": 44,
+          "rdvi": 48,
+          "root_domain_gmb_bl": 2,
+          "title": "Acheter Djellaba Homme Tissu Respirant & Personnalisable",
+          "url": "https://french.alibaba.com/g/mens-djellaba.html"
+        },
+        {
+          "description": "Une djellaba luxe est taillée pour tomber droit, sans déformation après quelques lavages. La doublure intérieure, souvent en satin ou en popeline fine, garantit ...",
+          "domain_gmb_bl": 2,
+          "dvi": 36,
+          "position": 45,
+          "rdvi": 36,
+          "root_domain_gmb_bl": 2,
+          "title": "Jellabas Luxe Homme | Collection Haut de Gamme",
+          "url": "https://mudaparis.fr/collections/jellaba-haut-de-gamme"
+        },
+        {
+          "description": "Qu'il soit porté comme robe de prière islamique à la mosquée ou comme tenue d'intérieur relaxante, ce caftan noir s'adapte à chaque instant de votre vie. Le ...",
+          "domain_gmb_bl": 1,
+          "dvi": 42,
+          "position": 46,
+          "rdvi": 42,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellaba homme musulman avec capuche robe de prière ...",
+          "url": "https://www.restaurantlacharrue.fr/produits/djellaba-homme-musulman-avec-capuche-robe-de-prire-islamique-noire-caftan-qamis-style-moyen-orient--s4-AB0GPW9X5T6"
+        },
+        {
+          "description": "Costumes traditionnels marocains et algériens près de Valenciennes. Nos ... Achetez ou louez vos costumes, jabadors et djellabas vers Valenciennes. Nous ...",
+          "domain_gmb_bl": 1,
+          "dvi": 1,
+          "position": 47,
+          "rdvi": 12,
+          "root_domain_gmb_bl": 1,
+          "title": "Vêtements pour homme pour vos événements",
+          "url": "https://www.auroyaumedeyassmine.fr/homme"
+        },
+        {
+          "description": "Vente djellaba homme moderne pas cher - Caftan Maroc | Jelaba homme, Jabador homme marocain ... Djellaba hommes pour mariage : Vente en ligne - Caftan Prestige ...",
+          "domain_gmb_bl": 5,
+          "dvi": 72,
+          "position": 48,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "29 idées de Jellaba homme - Pinterest",
+          "url": "https://fr.pinterest.com/oualid_rif/jellaba-homme/"
+        },
+        {
+          "description": "Thobe d'été blanc à capuche pour hommes 2023 Robe musulmane décontractée Djellaba marocaine ... Djellaba à capuche pour hommes 2024 Caftan traditionnel avec ...",
+          "domain_gmb_bl": 1,
+          "dvi": 47,
+          "position": 49,
+          "rdvi": 48,
+          "root_domain_gmb_bl": 2,
+          "title": "Djellaba homme - Vente Flash - Vêtements musulmans de ...",
+          "url": "https://french.alibaba.com/g/djellaba-man.html"
+        },
+        {
+          "description": "L'élégance traditionnelle au quotidienLe djellaba homme incarne parfaitement l'alliance entre le respect des traditions islamiques et le confort absolu ...",
+          "domain_gmb_bl": 1,
+          "dvi": 42,
+          "position": 50,
+          "rdvi": 42,
+          "root_domain_gmb_bl": 1,
+          "title": "Djellaba homme musulman et caftan traditionnel pour le ...",
+          "url": "https://www.restaurantlacharrue.fr/items/djellaba-homme-musulman-et-caftan-traditionnel-pour-le-ramadan--s3-AB0GPW6KY8B"
+        },
+        {
+          "description": "Inspirée de la célèbre djellaba marocaine et des coupes épurées de Dubaï, cette tunique longue revisite les classiques avec une touche de modernité. Sa coupe ...",
+          "domain_gmb_bl": 1,
+          "dvi": 42,
+          "position": 51,
+          "rdvi": 42,
+          "root_domain_gmb_bl": 1,
+          "title": "Qamis homme à manches courtes djellaba marocaine ample ...",
+          "url": "https://www.restaurantlacharrue.fr/produits/qamis-homme-manches-courtes-djellaba-marocaine-ample-et-lgre--s4-AB0GPVXS787"
+        },
+        {
+          "description": "30 août 2024 - Découvrez le tableau \"Djellabas Homme\" de moss sur Pinterest. Voir plus d'idées sur le thème djellaba, jellaba homme, homme.",
+          "domain_gmb_bl": 5,
+          "dvi": 72,
+          "position": 52,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "65 idées de Djellabas Homme",
+          "url": "https://fr.pinterest.com/stephaniooo/djellabas-homme/"
+        }
+      ],
+      "serp_date": "2026-08-20"
+    }
+  }
+}

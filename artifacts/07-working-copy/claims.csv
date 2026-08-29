@@ -1,0 +1,17 @@
+page_id,claim,status,proof_reference,publication_block
+HOME,Orientation ou comparaison selon critères explicites,PROUVABLE_PAR_STRUCTURE,artifacts/05-page-briefs/home.md,NO
+HOME,[BLOCAGE PUBLICATION : vérifier les catégories réellement disponibles et leurs URLs.],INFORMATION_MANQUANTE,inputs/merchant/,YES
+PILLAR-F,Orientation ou comparaison selon critères explicites,PROUVABLE_PAR_STRUCTURE,artifacts/05-page-briefs/pillar-f.md,NO
+PILLAR-F,[BLOCAGE PUBLICATION : valider les définitions et relier uniquement des catégories réellement documentées.],INFORMATION_MANQUANTE,inputs/merchant/,YES
+CAT-ABAYA,Orientation ou comparaison selon critères explicites,PROUVABLE_PAR_STRUCTURE,artifacts/05-page-briefs/cat-abaya.md,NO
+CAT-ABAYA,"[PREUVES BLOQUANTES : catalogue, prix, stock, matières, mesures, photos, livraison et retours.]",INFORMATION_MANQUANTE,inputs/merchant/,YES
+CAT-JILBAB,Orientation ou comparaison selon critères explicites,PROUVABLE_PAR_STRUCTURE,artifacts/05-page-briefs/cat-jilbab.md,NO
+CAT-JILBAB,"[PREUVES BLOQUANTES : configurations, mesures, matières, opacité, photos, prix, stock et retours.]",INFORMATION_MANQUANTE,inputs/merchant/,YES
+CAT-KHIMAR,Orientation ou comparaison selon critères explicites,PROUVABLE_PAR_STRUCTURE,artifacts/05-page-briefs/cat-khimar.md,NO
+CAT-KHIMAR,"[PREUVES BLOQUANTES : nombre de voiles, dimensions, matière, maintien, photos, prix, stock et retours.]",INFORMATION_MANQUANTE,inputs/merchant/,YES
+PILLAR-H,Orientation ou comparaison selon critères explicites,PROUVABLE_PAR_STRUCTURE,artifacts/05-page-briefs/pillar-h.md,NO
+PILLAR-H,"[BLOCAGE PUBLICATION : vérifier le catalogue homme, les usages et les caractéristiques réellement proposés.]",INFORMATION_MANQUANTE,inputs/merchant/,YES
+CAT-QAMIS,Orientation ou comparaison selon critères explicites,PROUVABLE_PAR_STRUCTURE,artifacts/05-page-briefs/cat-qamis.md,NO
+CAT-QAMIS,"[PREUVES BLOQUANTES : catalogue, guide tailles, matières, prix, stock, photos, livraison et retours.]",INFORMATION_MANQUANTE,inputs/merchant/,YES
+CAT-DJELLABA,Orientation ou comparaison selon critères explicites,PROUVABLE_PAR_STRUCTURE,artifacts/05-page-briefs/cat-djellaba.md,NO
+CAT-DJELLABA,"[PREUVES BLOQUANTES : modèles, mesures, matières, prix, stock, photos, livraison et retours.]",INFORMATION_MANQUANTE,inputs/merchant/,YES

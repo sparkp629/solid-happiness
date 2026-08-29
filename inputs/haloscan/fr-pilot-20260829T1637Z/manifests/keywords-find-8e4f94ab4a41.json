@@ -1,0 +1,27 @@
+{
+  "collected_at": "2026-08-29T16:47:25.719946+00:00",
+  "duration_ms": 2607,
+  "endpoint": "/keywords/find",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "exact_match": false,
+    "keep_seed": true,
+    "keyword": "qamis",
+    "keywords_sources": [
+      "serp",
+      "questions",
+      "highlights"
+    ],
+    "lineCount": 200,
+    "order": "desc",
+    "order_by": "volume",
+    "page": 1
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-find-8e4f94ab4a41.json",
+  "raw_sha256": "0f24cc864fc709ab8b8942a459725cd2245ee590083b1f39add76b16011ab8a4",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

@@ -1,0 +1,54 @@
+{
+  "market": "France",
+  "language": "fr",
+  "status": "SEEDS_CANDIDATES_FOR_PILOT",
+  "scope_decision": "inputs/merchant/gate-decision.json",
+  "brand": {
+    "domain": "ismcouture.com",
+    "instagram": "https://www.instagram.com/ismcouture/",
+    "status": "DECISION_HUMAINE"
+  },
+  "seed_keywords": [
+    "vêtement musulman",
+    "mode islamique",
+    "vêtement pudique femme",
+    "vêtement musulman homme",
+    "abaya",
+    "jilbab",
+    "khimar",
+    "qamis",
+    "djellaba homme",
+    "cape femme musulmane",
+    "veste homme musulman",
+    "mode islamique haut de gamme"
+  ],
+  "competitor_names_from_task": [
+    "My Qamis",
+    "O'Sarouel",
+    "EMIR",
+    "Anika",
+    "Mayssa"
+  ],
+  "provenance": [
+    {
+      "source": "Task.md",
+      "status": "FAIT_SOURCE_INTERNE",
+      "note": "Catégories, problèmes et concurrents candidats mentionnés dans le brief; les domaines exacts restent à résoudre."
+    },
+    {
+      "source": "https://ismcouture.com",
+      "status": "SOURCE_OFFICIELLE_CONFIRMEE",
+      "note": "Une extraction antérieure de la page d'accueil a exposé notamment jilbab, cape, djellaba homme, veste homme, abaya et khimar. L'accès automatisé actuel peut être bloqué alors que le site reste accessible aux visiteurs."
+    },
+    {
+      "source": "https://web.archive.org/web/20260511211614/https://www.ismcouture.com/",
+      "status": "SNAPSHOT_ARCHIVE_2026-05-11",
+      "note": "Contexte de récupération uniquement; ne pas utiliser pour prix ou disponibilité actuels."
+    }
+  ],
+  "pilot_limits": {
+    "max_seed_keywords": 12,
+    "max_results_per_discovery_call": 20,
+    "purpose": "Valider les réponses, coûts et formes de données avant l'analyse approfondie."
+  }
+}

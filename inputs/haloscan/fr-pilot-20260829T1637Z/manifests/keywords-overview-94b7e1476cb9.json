@@ -1,0 +1,20 @@
+{
+  "collected_at": "2026-08-29T16:59:50.538207+00:00",
+  "duration_ms": 4652,
+  "endpoint": "/keywords/overview",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "keyword": "vêtement femme voilée",
+    "requested_data": [
+      "metrics",
+      "serp"
+    ]
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-overview-94b7e1476cb9.json",
+  "raw_sha256": "2aec3e47cd0b19ac0718656408f4b5b820a836366878ab66dcfa9d4909447d65",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

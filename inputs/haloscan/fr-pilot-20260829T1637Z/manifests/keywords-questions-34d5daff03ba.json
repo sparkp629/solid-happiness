@@ -1,0 +1,22 @@
+{
+  "collected_at": "2026-08-29T17:01:32.462346+00:00",
+  "duration_ms": 4917,
+  "endpoint": "/keywords/questions",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "exact_match": false,
+    "keep_only_paa": false,
+    "keyword": "abaya",
+    "lineCount": 100,
+    "order": "desc",
+    "order_by": "volume",
+    "page": 1
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-questions-34d5daff03ba.json",
+  "raw_sha256": "3b42f37de52b36c3879416e4b567bba83d24ab6bf3adcdcdeb67f5d3d9748954",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

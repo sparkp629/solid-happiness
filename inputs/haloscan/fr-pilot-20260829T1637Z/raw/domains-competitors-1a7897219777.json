@@ -1,0 +1,6 @@
+{
+  "message": "Cannot POST /api/domains/competitors",
+  "path": "/api/domains/competitors",
+  "statusCode": 404,
+  "timestamp": "2026-08-29T16:39:26.291Z"
+}

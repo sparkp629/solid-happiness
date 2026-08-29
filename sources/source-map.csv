@@ -1,0 +1,10 @@
+canonical_name,role,priority,state,bytes,lines,sha256,source_path,frozen_path
+Task.md,Cahier des charges SEO et segments,3,PRESENT_NON_EMPTY,7710,19,8c0f945b976ab76f7afce51948f7b12c16e69efabf04250db1a6ca5f6fb2d627,Task.md,sources/originals/Task.md
+New Strategy.md,Contexte et pistes commerciales,8,PRESENT_NON_EMPTY,4536,10,1a294f0d00d71439c758ffdacf0338a175df4885c2863be29715ac8442543e08,New Strategy.md,sources/originals/New Strategy.md
+Copy.md,Techniques de persuasion,9,PRESENT_NON_EMPTY,3722,53,a6fbc574389a33c2a7cc9382c2665a18f4f46cd7e91ff27606b86f6308446ef0,Copy.md,sources/originals/Copy.md
+4 - bulldozer.md,Structure source à trous,5,PRESENT_NON_EMPTY,7303,161,ce92faf5cb64bfda8bad3ee2193c683a5ed913645a8a13a0862751541ed9ad93,4 - bulldozer.md,sources/originals/4 - bulldozer.md
+2bulldozer-ismcouture.md,Exemples exploratoires et source de nomenclature,7,PRESENT_NON_EMPTY,13980,433,bc0d47c21721f5fde637b05a8f098bded2a0474c55175d375c3b5d255581a758,2bulldozer-ismcouture.md,sources/originals/2bulldozer-ismcouture.md
+5 bulldozer et variantes.md,Nomenclature clarifiée,6,PRESENT_NON_EMPTY,3319,259,89d00b47f1b7b5806abd4f1b05ff958e18229d10bf94962ec32bc855b0b95a0b,5 bulldozer et variantes.md,sources/originals/5 bulldozer et variantes.md
+Final-Prompt-Variante.md,Règles de sélection et traçabilité,4,PRESENT_NON_EMPTY,2899,38,41122674062fba36c9ba3eb8a4c9fed61e91ba76a316025dff82ee93bc12cb73,Final-Prompt-Variante.md,sources/originals/Final-Prompt-Variante.md
+TitlesMagnetico.md,Règles de titrage après rédaction,11,PRESENT_NON_EMPTY,2600,26,7953dbb436e8a450a45e179764a281aa41d1699e2539c290cc2276e1945913f9,TitlesMagnetico.md,sources/originals/TitlesMagnetico.md
+Matière brute ismcouture.txt,Matière créative non factuelle,10,PRESENT_NON_EMPTY,12019,55,4c63356ba03715f5ff835b4554c358b66b138b57d53218cc9aa998a3b11fad42,Matière brute ismcouture.txt,sources/originals/Matière brute ismcouture.txt

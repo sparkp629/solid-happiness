@@ -1,0 +1,32 @@
+{
+  "collected_at": "2026-08-29T16:39:29.122265+00:00",
+  "duration_ms": 2669,
+  "endpoint": "/keywords/bulk",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "keywords": [
+      "vêtement musulman",
+      "mode islamique",
+      "vêtement pudique femme",
+      "vêtement musulman homme",
+      "abaya",
+      "jilbab",
+      "khimar",
+      "qamis",
+      "djellaba homme",
+      "cape femme musulmane",
+      "veste homme musulman",
+      "mode islamique haut de gamme"
+    ],
+    "lineCount": 20,
+    "order_by": "keep",
+    "page": 1
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-bulk-a20b8232c806.json",
+  "raw_sha256": "145567529b17b972b968b3003a520403027b08b7d86e08be96fe2b042ac8c062",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

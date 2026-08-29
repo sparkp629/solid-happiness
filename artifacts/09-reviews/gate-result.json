@@ -1,0 +1,13 @@
+{
+  "gate": 9,
+  "status": "COMPLETE_WITH_BLOCKERS_ESCALATED_TO_RECAP",
+  "human_approval": "NOT_REQUIRED_INTERMEDIATE",
+  "review_count": 7,
+  "blocker_count": 5,
+  "accepted_risk_count": 0,
+  "production_allowed": false,
+  "blocking_errors": [],
+  "warnings": [
+    "Les bloqueurs n’empêchent pas le Recap.md; ils interdisent la production et les claims concernés."
+  ]
+}

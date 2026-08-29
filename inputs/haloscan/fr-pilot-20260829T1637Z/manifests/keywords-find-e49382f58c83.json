@@ -1,0 +1,27 @@
+{
+  "collected_at": "2026-08-29T16:48:57.138767+00:00",
+  "duration_ms": 91320,
+  "endpoint": "/keywords/find",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "exact_match": false,
+    "keep_seed": true,
+    "keyword": "djellaba homme",
+    "keywords_sources": [
+      "serp",
+      "questions",
+      "highlights"
+    ],
+    "lineCount": 200,
+    "order": "desc",
+    "order_by": "volume",
+    "page": 1
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-find-e49382f58c83.json",
+  "raw_sha256": "6e57d38ec7c4104c802a2b0916e61e16d20b13f7596013e610f89f4bf25ef689",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

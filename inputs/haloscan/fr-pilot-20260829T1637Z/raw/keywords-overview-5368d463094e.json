@@ -1,0 +1,563 @@
+{
+  "ads_metrics": {
+    "competition": 1,
+    "cpc": 0.4,
+    "impressions": 1072,
+    "keyword_id": 108955695,
+    "provider_id": 1,
+    "search_date": "2026-01-23",
+    "volume": 5400
+  },
+  "errors": [],
+  "keyword": "khimar",
+  "seo_metrics": {
+    "allintitle_count": 870000,
+    "keyword_count": 2027,
+    "keyword_visibility_index": 29.07,
+    "kgr": 511.76,
+    "results_count": 118000,
+    "volume": 1700
+  },
+  "serp": {
+    "failure_reason": null,
+    "keyword": "khimar",
+    "response_code": null,
+    "response_time": "3.757 secs",
+    "result_count": 53,
+    "results": {
+      "serp": [
+        {
+          "description": "Petite Fille · Allaitement · VOIR TOUT. Voile. Voile. Hijab | Soie de Médine · Hijab ... khimar, khimar long, KHIMAR JERSEY - Alniya Paris. KHIMAR JERSEY · KHIMAR ...",
+          "domain_gmb_bl": 0,
+          "dvi": 34,
+          "position": 1,
+          "rdvi": 34,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar",
+          "url": "https://alniyaparis.com/collections/khimar"
+        },
+        {
+          "description": "Le khimar est un voile à porter avec une abaya large pour une tenue pudique. À mi-chemin entre le hijab et le jilbab, le khimar possède un bonnet intégré. Il ...",
+          "domain_gmb_bl": 1,
+          "dvi": 50,
+          "position": 2,
+          "rdvi": 50,
+          "root_domain_gmb_bl": 1,
+          "title": "Collection khimar long khimar pas cher",
+          "url": "https://neyssa-shop.com/fr/220-khimar"
+        },
+        {
+          "description": "KHIMAR MI-LONG EN MOUSSELINE BANDEAU EN JERSEY. €19.99.",
+          "domain_gmb_bl": 0,
+          "dvi": 30,
+          "position": 3,
+          "rdvi": 30,
+          "root_domain_gmb_bl": 0,
+          "title": "Collection Khimars – BANTIK",
+          "url": "https://bantik.co/collections/tous-les-khimars"
+        },
+        {
+          "description": "Mes bons de réduction. A propos de nous. A propos de nous. A propos de nous; Horaire de la boutique à Toulouse; Itinéraire; Contactez-nous. Contact Whatsapp.",
+          "domain_gmb_bl": 0,
+          "dvi": 33,
+          "position": 4,
+          "rdvi": 33,
+          "root_domain_gmb_bl": 1,
+          "title": "Khimar",
+          "url": "https://akhawat.fr/fr/66-khimar"
+        },
+        {
+          "description": "Le khimar est un voile islamique porté par les femmes musulmanes. Il couvre la tête et la poitrine, laissant seulement le visage visible.",
+          "domain_gmb_bl": 0,
+          "dvi": 39,
+          "position": 5,
+          "rdvi": 39,
+          "root_domain_gmb_bl": 0,
+          "title": "Zoom sur le khimar islamique légiféré - Hijrati",
+          "url": "https://hijrati.fr/blogs/news/zoom-sur-le-khimar-islamique-legifere"
+        },
+        {
+          "description": "Khimar Soie de médine · €15,50 EUR Prix normal€20,50 EUR ; Khimar maxi long Jazz · €13,50 EUR ; Ensemble abaya et khimar jamila · €33,50 EUR.",
+          "domain_gmb_bl": 0,
+          "dvi": 38,
+          "position": 6,
+          "rdvi": 38,
+          "root_domain_gmb_bl": 2,
+          "title": "Khimar - JENNAH | Boutique",
+          "url": "https://jennah-boutique.com/collections/khimar"
+        },
+        {
+          "description": "Le hijab est un foulard porté par les femmes musulmanes et dans la plupart des cas, la raison principale est de couvrir la tête et la poitrine. En effet, nous ...",
+          "domain_gmb_bl": 1,
+          "dvi": 50,
+          "position": 7,
+          "rdvi": 50,
+          "root_domain_gmb_bl": 1,
+          "title": "Quelle est la différence entre un Khimar et un Jilbab ? - Neyssa Shop",
+          "url": "https://neyssa-shop.com/blog/quelle-est-la-difference-entre-un-khimar-et-un-jilbab/"
+        },
+        {
+          "description": "Khimars & Hijabs : Modestie, Confort et Élégance ; Maxi Khimar Classique. Note 4.91 sur 5. (45). 8.45 € ; Maxi Khimar 140. Note 4.86 sur 5. (14). 7.75 € ; Khimar ...",
+          "domain_gmb_bl": 0,
+          "dvi": 36,
+          "position": 8,
+          "rdvi": 36,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimars",
+          "url": "https://www.oummi-abi-moi.com/categorie-produit/collection-femmes/khimars-hijabs/"
+        },
+        {
+          "description": "Khimar · Khimar niqab égyptien KH03 · Khimar KH04 tissu jazz · Khimar KH05 tissu Saphyr... · Khimar Satin KH11 · Cape jilbab Raja sans... · Khimar Premium ultra ...",
+          "domain_gmb_bl": 0,
+          "dvi": 40,
+          "position": 9,
+          "rdvi": 40,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar et niqab",
+          "url": "https://www.nabira.fr/312-khimar"
+        },
+        {
+          "description": "Voile, qu'on appelle aussi foulard islamique, qui se présente sous la forme d'un long morceau de tissu qui couvre la tête et en descend de manière à couvrir ...",
+          "domain_gmb_bl": 2,
+          "dvi": 66,
+          "position": 10,
+          "rdvi": 66,
+          "root_domain_gmb_bl": 3,
+          "title": "khimar — Wiktionnaire, le dictionnaire libre",
+          "url": "https://fr.wiktionary.org/wiki/khimar"
+        },
+        {
+          "description": "Fabriqué en Turquie, le khimar Jazz est confectionné dans un tissu léger et fluide. Sa texture douce offre un tombé élégant, et sa conception assure une ...",
+          "domain_gmb_bl": 0,
+          "dvi": 38,
+          "position": 11,
+          "rdvi": 38,
+          "root_domain_gmb_bl": 1,
+          "title": "Khimars - Chic & Modesty",
+          "url": "https://chicandmodesty.com/collections/khimars"
+        },
+        {
+          "description": "Le Khimar est un hijab prêt-à-enfiler, pensé pour allier praticité et élégance. Facile à enfiler, il ne nécessite ni pince pour le fixer au menton, ...",
+          "domain_gmb_bl": 0,
+          "dvi": 35,
+          "position": 12,
+          "rdvi": 35,
+          "root_domain_gmb_bl": 0,
+          "title": "Large choix de khimars de qualité",
+          "url": "https://oummimuslim.com/collections/khimar"
+        },
+        {
+          "description": "24 avr. 2024 — À la différence du hijab, les khimars sont conçus avec des attaches, des boutons ou des élastiques à nouer pour faciliter le port et la fixation ...",
+          "domain_gmb_bl": 0,
+          "dvi": 36,
+          "position": 13,
+          "rdvi": 36,
+          "root_domain_gmb_bl": 0,
+          "title": "Hijab & Khimar : la différence et comment choisir ?",
+          "url": "https://www.oummi-abi-moi.com/hijab-khimar-la-difference-et-comment-choisir/"
+        },
+        {
+          "description": "Khimar ; Hijab khimar prêt à enfiler · 14,90 € · + 15 ; Khimar 2 voiles mousseline à nouer · 11,90 € · + 14 ; Khimar satin · 21,90 € · + 4 ; Khimar avec fentes · 29,90 €.",
+          "domain_gmb_bl": 1,
+          "dvi": 34,
+          "position": 14,
+          "rdvi": 34,
+          "root_domain_gmb_bl": 1,
+          "title": "Khimar, court, long hijab, haut de jilbab pour femme musulmane voilée",
+          "url": "https://www.mimoza-store.com/fr/253-khimar"
+        },
+        {
+          "description": "27 janv. 2022 - Découvrez le tableau \"Khimar \" de M'sakni sur Pinterest. Voir plus d'idées sur le thème femme musulmane, mode femme voilée, jilbeb style.",
+          "domain_gmb_bl": 5,
+          "dvi": 72,
+          "position": 15,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "94 idées de Khimar | femme musulmane, mode femme voilée ...",
+          "url": "https://fr.pinterest.com/msakniyasmine311/khimar/"
+        },
+        {
+          "description": "Khimar pointu, couleur vieux rose (2 longueurs). À partir de €21,99 ... Khimar soie de Medine, couleur vert d'eau (2 longueurs). Épuisé · Khimar pointu ...",
+          "domain_gmb_bl": 0,
+          "dvi": 32,
+          "position": 16,
+          "rdvi": 32,
+          "root_domain_gmb_bl": 0,
+          "title": "KHIMAR",
+          "url": "https://royaumedujilbeb.com/collections/khimar"
+        },
+        {
+          "description": "Le Khimar, un voile complémentaire à l'abaya pour une tenue pudique, se situe entre le hijab et le jilbab, avec un bonnet intégré pour une facilité ...",
+          "domain_gmb_bl": 0,
+          "dvi": 33,
+          "position": 17,
+          "rdvi": 33,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar - HIJAB ABAYA QAMIS - Mon Hijab Pas Cher",
+          "url": "https://www.monhijabpascher.com/categorie-produit/khimar/"
+        },
+        {
+          "description": "Le khimar est un hijab à enfiler qui s'attache comme le haut d'un Jilbab à nouer derrière la tête, il couvre entièrement le dos et la poitrine, il a une forme V ...",
+          "domain_gmb_bl": 1,
+          "dvi": 30,
+          "position": 18,
+          "rdvi": 30,
+          "root_domain_gmb_bl": 1,
+          "title": "Khimar long à enfiler haut jilbab femme musulmane",
+          "url": "https://lamis-boutique.fr/fr/119-khimar"
+        },
+        {
+          "description": "Khimar soie de médine,khimar hijab à enfiler haut jilbab pour femme musulmane voilée · 4,24,2 sur 5 étoiles (16).",
+          "domain_gmb_bl": 5527,
+          "dvi": 75,
+          "position": 19,
+          "rdvi": 75,
+          "root_domain_gmb_bl": 5544,
+          "title": "Amazon.fr : Khimar",
+          "url": "https://www.amazon.fr/khimar/s?k=khimar"
+        },
+        {
+          "description": "Le khimar et le hijab​. Difficile pour beaucoup d'entre nous de distingué réellement la différence entre ces deux voiles ! Enfaite, ce n'est pas ...",
+          "domain_gmb_bl": 0,
+          "dvi": 22,
+          "position": 20,
+          "rdvi": 22,
+          "root_domain_gmb_bl": 0,
+          "title": "Le khimar, le voile de la femme musulmane",
+          "url": "https://israamode.com/khimar"
+        },
+        {
+          "description": "Voile, qu'on appelle aussi foulard islamique, qui se présente sous la forme d'un long morceau de tissu qui couvre la tête et en descend de manière à couvrir ...",
+          "domain_gmb_bl": 0,
+          "dvi": 15,
+          "position": 21,
+          "rdvi": 15,
+          "root_domain_gmb_bl": 0,
+          "title": "KHIMARS",
+          "url": "https://veijab.com/collections/khimar"
+        },
+        {
+          "description": "4 mai 2024 ... Le khimar 3 voiles est l'un des styles les plus populaires, offrant une couverture complète tout en restant léger et fluide. Disponible en ...",
+          "domain_gmb_bl": 0,
+          "dvi": 29,
+          "position": 22,
+          "rdvi": 29,
+          "root_domain_gmb_bl": 0,
+          "title": "Tout savoir sur le Khimar - Qu'est-ce que le Khimar ? – Sabr Mastour",
+          "url": "https://sabrmastour.com/blogs/blog-sabr-mastour/tout-savoir-sur-le-khimar"
+        },
+        {
+          "description": "Le khimar ne vous dit rien ? Peut-être appelez-vous cela un hijab ? Un foulard, ou encore un voile ? Quelques différences existent tout de même entre ces ...",
+          "domain_gmb_bl": 0,
+          "dvi": 41,
+          "position": 23,
+          "rdvi": 41,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar femme",
+          "url": "https://www.my-jilbab.com/fr/33-khimar"
+        },
+        {
+          "description": "Découvrez au fil du temps une grande collection de khimars dans votre catégorie hijab/khimar : khimar 1 voile, 2 voiles, 3 voiles - Khimar mi-long, khimar maxi.",
+          "domain_gmb_bl": 0,
+          "dvi": 28,
+          "position": 24,
+          "rdvi": 28,
+          "root_domain_gmb_bl": 0,
+          "title": "Large sélection de khimar",
+          "url": "https://muslimparadise.fr/fr/32-khimar"
+        },
+        {
+          "description": "Fabriqué en tissu \"woolpeach\", ce khimar est non seulement léger, mais aussi infroissable, ce qui le rend idéal pour un usage quotidien. Le bandeau en lycra ...",
+          "domain_gmb_bl": 0,
+          "dvi": 5,
+          "position": 25,
+          "rdvi": 5,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar moyen lycra | Layali - Modestmode",
+          "url": "https://layalimodemodeste.com/khimar-moyen-lycra"
+        },
+        {
+          "description": "KHIMARS ; Maxi khimar fentes jazz 10971. 22,00 ; Khimar Hijab malaisien. 14,00 ; Khimar mousseline 2 voiles. 22,50 ; Khimar Mousseline 3 voiles. 23,00 ; Khimar long ...",
+          "domain_gmb_bl": 0,
+          "dvi": 25,
+          "position": 26,
+          "rdvi": 25,
+          "root_domain_gmb_bl": 0,
+          "title": "Archives des KHIMARS",
+          "url": "https://bayoscollection.com/categorie-produit/khimars/"
+        },
+        {
+          "description": "Le Khimar le voile de la femme musulmane. Le Khimar représente bien plus qu'un voile ordinaire. Il incarne la quintessence de la pudeur et de l'élégance ...",
+          "domain_gmb_bl": 0,
+          "dvi": 24,
+          "position": 27,
+          "rdvi": 24,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar: Élégance, Confort et Pudeur - Guide d'Achat - Easydin",
+          "url": "https://easydin.com/khimar"
+        },
+        {
+          "description": "Un khimar est une élégante couverture islamique qui couvre la tête, les épaules et le dos. Ce tissu polyvalent va du drapé élégant jusqu'au-dessus des hanches, ...",
+          "domain_gmb_bl": 0,
+          "dvi": 24,
+          "position": 28,
+          "rdvi": 24,
+          "root_domain_gmb_bl": 0,
+          "title": "Achetez du Khimar sur Islamatischekleding.nl",
+          "url": "https://islamitischekleding.fr/pages/khimar"
+        },
+        {
+          "description": "Le khimar est un long morceau de tissu qui couvre les cheveux et le haut du corps de la femme musulmane. Contrairement à d'autres voiles, il descend souvent ...",
+          "domain_gmb_bl": 0,
+          "dvi": 35,
+          "position": 29,
+          "rdvi": 35,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar pour femme Musulmane- Page 3 sur 3",
+          "url": "https://abaya.fr/khimar/page/3/"
+        },
+        {
+          "description": "2 févr. 2023 — Le khimar est un vêtement traditionnel porté par les femmes musulmanes pour couvrir leurs cheveux, le cou et souvent les épaules. Il peut être ...",
+          "domain_gmb_bl": 0,
+          "dvi": 32,
+          "position": 30,
+          "rdvi": 32,
+          "root_domain_gmb_bl": 0,
+          "title": "Qu'est ce qu'un khimar",
+          "url": "https://www.my-qamis-homme.com/blogs/my-qamis-homme-blog/quest-ce-quun-khimar"
+        },
+        {
+          "description": "Découvrez notre khimar pas cher chez Abaya Femme Boutique. Trouvez le khimar long, khimar soie de Médine, khimar 3 voiles ou khimar court idéal pour vous.",
+          "domain_gmb_bl": 0,
+          "dvi": 22,
+          "position": 31,
+          "rdvi": 22,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar Pas Cher - Boutique Abaya Femme",
+          "url": "https://abayafemme.com/khimar-pas-cher/"
+        },
+        {
+          "description": "Nous proposons une large sélection de vêtements élégants et couvrants pour les femmes souhaitant allier mode et respect de leurs convictions. Des robes longues ...",
+          "domain_gmb_bl": 1,
+          "dvi": 28,
+          "position": 32,
+          "rdvi": 28,
+          "root_domain_gmb_bl": 1,
+          "title": "Khimar - Alliyah Boutique",
+          "url": "https://alliyah-boutique.com/fr/30-khimar"
+        },
+        {
+          "description": "Le khimar désigne plus précisément une cape plus ou moins longue souvent décrite comme un long hijab. Il n'est d'ailleurs pas bien différent du hijab simple.",
+          "domain_gmb_bl": 0,
+          "dvi": 39,
+          "position": 33,
+          "rdvi": 39,
+          "root_domain_gmb_bl": 1,
+          "title": "Khimar - My Qamis",
+          "url": "https://www.my-qamis.com/fr/76-khimar"
+        },
+        {
+          "description": "Découvrez dans notre boutique musulmane en ligne tout ce qu'il y a à savoir à propos du khimar 1 voile. Un vêtement tendance et conforme à la fois !",
+          "domain_gmb_bl": 0,
+          "dvi": 21,
+          "position": 34,
+          "rdvi": 21,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar 1 voile | Le vêtement de la femme musulmane ...",
+          "url": "https://www.jilbab-femme.com/50-khimar-1-voile"
+        },
+        {
+          "description": "Filtrer ; Voile en Jersey Premium · 15,00€ ; Khimar arrondi Jersey Premium · 20,00€ ; Khimar pointu en Jersey Premium · 30,00€ ; Khimar Long Mousseline · 40,00€.",
+          "domain_gmb_bl": 0,
+          "dvi": 21,
+          "position": 35,
+          "rdvi": 21,
+          "root_domain_gmb_bl": 0,
+          "title": "Voiles et Khimars – NOFACE COLLECTION",
+          "url": "https://www.nofacecollection.fr/collections/khimar"
+        },
+        {
+          "description": "KHIMAR. Affiner. 1 produit. Trier par. Meilleures ventes. Meilleures ventesAlphabétique, de ... Khimar Noir. €9,99 EUR. Mini prix. Cartes cadeaux. Paiement ...",
+          "domain_gmb_bl": 0,
+          "dvi": 7,
+          "position": 36,
+          "rdvi": 7,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimars",
+          "url": "https://hijabymeissa.fr/collections/khimars"
+        },
+        {
+          "description": "Robe et Khimar assortis en Jazz 2 voiles. 36.99 €. Adoptez un style à la fois élégant et respectueux avec notre ensemble robe et Khimar en Jazz 2 voiles. Conçu ...",
+          "domain_gmb_bl": 0,
+          "dvi": 29,
+          "position": 37,
+          "rdvi": 29,
+          "root_domain_gmb_bl": 0,
+          "title": "Robe et Khimar assortis en Jazz 2 voiles - Assalamshop",
+          "url": "https://assalamshop.com/product/robe-et-khimar-en-jazz-2-voile-assortis/"
+        },
+        {
+          "description": "Khimar refers to a cloak of varying length, often described as a long hijab. It's not very different from a simple hijab. It does, however, go lower, below the ...",
+          "domain_gmb_bl": 0,
+          "dvi": 39,
+          "position": 38,
+          "rdvi": 39,
+          "root_domain_gmb_bl": 1,
+          "title": "Cheap Khimar online I Various models in just a few clicks - My Qamis",
+          "url": "https://www.my-qamis.com/en/76-khimar"
+        },
+        {
+          "description": "9 produits · KHIMAR JERSEY · ENSEMBLE ABAYA KHIMAR HAFIDA ...",
+          "domain_gmb_bl": 0,
+          "dvi": 11,
+          "position": 39,
+          "rdvi": 11,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimars",
+          "url": "https://selmaya.fr/collections/khimars"
+        },
+        {
+          "description": "Achetez grâce aux conseils d'experts de Najma Najma dans leur dernière vidéo Ensemble complet omra abaya et khimar. ... Créer un compte professionnel gratuit ...",
+          "domain_gmb_bl": 5527,
+          "dvi": 75,
+          "position": 40,
+          "rdvi": 75,
+          "root_domain_gmb_bl": 5544,
+          "title": "Regardez Ensemble complet omra abaya et khimar",
+          "url": "https://www.amazon.fr/live/video/16623fb9bebf4ab09210cf2c222fabfd?ref_=asvh_vdp"
+        },
+        {
+          "description": "... ENFANT · KHIMAR · HIJAB · Hijab à enfiler Jersey premium · Jersey luxe satiné · Jersey Premium · Soie de médine · Satiné · COFFRET HIJAB · DECO EID. Livraison ...",
+          "domain_gmb_bl": 0,
+          "dvi": 10,
+          "position": 41,
+          "rdvi": 10,
+          "root_domain_gmb_bl": 0,
+          "title": "Archives des KHIMAR - Hijabee Sada",
+          "url": "https://www.hijabee.fr/categorie-produit/khimar/"
+        },
+        {
+          "description": "Khimar soie de Medine vert kaki pour femme. Choix des options Ce produit a plusieurs variations. Les options peuvent être choisies sur la page du produit.",
+          "domain_gmb_bl": 1,
+          "dvi": 11,
+          "position": 42,
+          "rdvi": 11,
+          "root_domain_gmb_bl": 1,
+          "title": "Archives des Khimar - moonmus-collection",
+          "url": "https://moonmus-collection.com/index.php/categorie-produit/hijab/khimar/"
+        },
+        {
+          "description": "Description, tapis de prière épais nouveau, Block de texte. Content, tapis de prière à 5 € si vous prenez 5 pièces la 6 éme gratuit !",
+          "domain_gmb_bl": 0,
+          "dvi": 20,
+          "position": 43,
+          "rdvi": 20,
+          "root_domain_gmb_bl": 1,
+          "title": "khimar Adulte - Magasin Oujda",
+          "url": "https://magasinoujda.fr/produit/khimar-adulte/"
+        },
+        {
+          "description": "Khimar long se nouant à l'arrière de la tête à l'aide d'un lien comme un jilbab. Khimar idéal par-dessus une abaya, donne un fini habillé et élégant.",
+          "domain_gmb_bl": 2,
+          "dvi": 24,
+          "position": 44,
+          "rdvi": 24,
+          "root_domain_gmb_bl": 2,
+          "title": "Khimars",
+          "url": "https://alqamar-boutique.fr/fr/169-khimars"
+        },
+        {
+          "description": "Khimar 1 voile – Microfibre Royal – Jamila – KH1V. 17.90€ – 19.90€ ...",
+          "domain_gmb_bl": 1,
+          "dvi": 9,
+          "position": 45,
+          "rdvi": 9,
+          "root_domain_gmb_bl": 1,
+          "title": "Khimar",
+          "url": "https://boutique-luqman.com/categorie-produit/pret-a-porter/femme/khimar/"
+        },
+        {
+          "description": "Shop stijlvolle khimars bij Hijab Heela. Ontdek onze collectie losse khimars in premium stoffen. Gratis verzending vanaf €60.",
+          "domain_gmb_bl": 0,
+          "dvi": 13,
+          "position": 46,
+          "rdvi": 13,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar - Elegante Islamitische Hoofdbedekking | Hijab Heela",
+          "url": "https://www.hijabheela.fr/collections/dameskleding-hijab"
+        },
+        {
+          "description": "On vous parle ici de LA pièce bestseller du dressing de la femme musulmane moderne : l'incontournable khimar !",
+          "domain_gmb_bl": 1,
+          "dvi": 25,
+          "position": 47,
+          "rdvi": 25,
+          "root_domain_gmb_bl": 1,
+          "title": "Khimar femme I Voile pas cher I Très bonne qualité",
+          "url": "https://www.ma-boutique-musulmane.com/33-khimar"
+        },
+        {
+          "description": "2 hijab. Nouveau coton Jersey Hijab prêt à porter instantané Bawal foulard instantané pour les femmes musulmanes prière malaisie bandeau Khimar écharpe.",
+          "domain_gmb_bl": 0,
+          "dvi": 22,
+          "position": 48,
+          "rdvi": 22,
+          "root_domain_gmb_bl": 0,
+          "title": "khimar coton",
+          "url": "https://amalhana.fr/collections/khimar-coton/"
+        },
+        {
+          "description": "Le khimar est un vêtement emblématique de la garde-robe féminine musulmane, reconnu pour sa simplicité et son élégance. Il s'agit d'un voile ample qui couvre la ...",
+          "domain_gmb_bl": 0,
+          "dvi": 1,
+          "position": 49,
+          "rdvi": 1,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar | Hijab & Voile",
+          "url": "https://www.hijabetvoile.com/khimar/"
+        },
+        {
+          "description": "Le khimar est un vêtement islamique qui couvre la tête, les épaules et la poitrine de la femme musulmane. C'est un type de voile plus couvrant que le simple ...",
+          "domain_gmb_bl": 0,
+          "dvi": 38,
+          "position": 50,
+          "rdvi": 38,
+          "root_domain_gmb_bl": 1,
+          "title": "Qu'est-ce que le khimar",
+          "url": "https://moonia-boutique.com/quest-ce-que-le-khimar/"
+        },
+        {
+          "description": "Découvrez notre collection de khimar, conçue pour allier élégance et modestie. Parfaits pour la prière ou le quotidien, nos khimars offrent confort et style ...",
+          "domain_gmb_bl": 0,
+          "dvi": 34,
+          "position": 51,
+          "rdvi": 34,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar",
+          "url": "https://miss-hijab.fr/collections/khimar"
+        },
+        {
+          "description": "Le khimar est un voile qui couvre la tête, les épaules et une partie du haut du corps. Il s'arrête généralement au niveau de la taille ou un peu plus bas. Le ...",
+          "domain_gmb_bl": 0,
+          "dvi": 18,
+          "position": 52,
+          "rdvi": 18,
+          "root_domain_gmb_bl": 0,
+          "title": "Khimar et Jilbab",
+          "url": "https://airdorient.fr/categorie-produit/mode-orientale/vetements-orientaux-et-islamiques/khimar/"
+        },
+        {
+          "description": "Mon Khimar  . Légèreté, fluidité et couvrance en toute simplicité. ; Mon Jilbab. Une tenue complète pour une pudeur harmonieuse ; Le Niqab. Un Voile de ...",
+          "domain_gmb_bl": 0,
+          "dvi": 1,
+          "position": 53,
+          "rdvi": 1,
+          "root_domain_gmb_bl": 0,
+          "title": "Découvrez nos voiles et hijabs élégants - Splendide",
+          "url": "https://www.masplendide.fr/jilbab-khimar-niqab"
+        }
+      ],
+      "serp_date": "2026-08-20"
+    }
+  }
+}

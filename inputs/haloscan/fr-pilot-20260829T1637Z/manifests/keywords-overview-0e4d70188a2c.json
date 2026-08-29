@@ -1,0 +1,20 @@
+{
+  "collected_at": "2026-08-29T16:59:45.768208+00:00",
+  "duration_ms": 4261,
+  "endpoint": "/keywords/overview",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "keyword": "tenue musulmane",
+    "requested_data": [
+      "metrics",
+      "serp"
+    ]
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-overview-0e4d70188a2c.json",
+  "raw_sha256": "60b6307bdd54b237168f909e7236a99e1755bee400c46e23d671a563c1c51910",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

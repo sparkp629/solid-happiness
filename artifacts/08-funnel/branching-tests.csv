@@ -1,0 +1,8 @@
+entry,choice,destination,condition,data_collected,honest_exit
+HOME,Femme,PILLAR-F,Choix explicite,none,Retour accueil
+HOME,Homme,PILLAR-H,Choix explicite,none,Retour accueil
+PILLAR-F,Abaya,CAT-ABAYA,Intérêt catégorie,none,Comparer autres catégories
+PILLAR-F,Jilbab,CAT-JILBAB,Intérêt catégorie,none,Comparer autres catégories
+PILLAR-F,Khimar,CAT-KHIMAR,Intérêt catégorie,none,Comparer autres catégories
+PILLAR-H,Qamis,CAT-QAMIS,Intérêt catégorie,none,Comparer djellaba
+PILLAR-H,Djellaba,CAT-DJELLABA,Intérêt catégorie,none,Comparer qamis

@@ -1,8 +1,13 @@
-.env
-# Environnement Python
-.venv/
-__pycache__/
-*.pyc
-# Fichiers contenant potentiellement des secrets
+# Secrets locaux
 .env
 .env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Artefacts locaux temporaires
+*.log

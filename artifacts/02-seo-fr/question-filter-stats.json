@@ -1,0 +1,44 @@
+{
+  "abaya": {
+    "total": 100,
+    "direct": 3,
+    "category_related": 13,
+    "noise": 84
+  },
+  "djellaba homme": {
+    "total": 100,
+    "direct": 4,
+    "category_related": 9,
+    "noise": 87
+  },
+  "jilbab": {
+    "total": 100,
+    "direct": 4,
+    "category_related": 58,
+    "noise": 38
+  },
+  "khimar": {
+    "total": 100,
+    "direct": 1,
+    "category_related": 41,
+    "noise": 58
+  },
+  "mode islamique": {
+    "total": 100,
+    "direct": 71,
+    "category_related": 1,
+    "noise": 28
+  },
+  "qamis": {
+    "total": 100,
+    "direct": 5,
+    "category_related": 24,
+    "noise": 71
+  },
+  "vêtement femme voilée": {
+    "total": 100,
+    "direct": 39,
+    "category_related": 19,
+    "noise": 42
+  }
+}

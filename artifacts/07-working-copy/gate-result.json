@@ -1,0 +1,12 @@
+{
+  "gate": 7,
+  "status": "PASSED_WITH_PUBLICATION_BLOCKS",
+  "human_approval": "NOT_REQUIRED",
+  "working_body_count": 8,
+  "title_set_count": 8,
+  "publication_blocked_pages": 8,
+  "blocking_errors": [],
+  "warnings": [
+    "Tous les textes sont explicitement non publiables tant que les références, URLs et preuves manquantes ne sont pas résolues."
+  ]
+}

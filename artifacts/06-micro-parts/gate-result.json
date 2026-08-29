@@ -1,0 +1,24 @@
+{
+  "gate": 6,
+  "status": "PASSED_TECHNICAL",
+  "human_approval": "NOT_REQUIRED",
+  "page_outline_count": 8,
+  "selected_micro_part_uses": 62,
+  "globally_excluded_high_risk_parts": [
+    "5.2",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "23",
+    "26",
+    "27",
+    "28",
+    "29",
+    "30",
+    "33",
+    "34"
+  ],
+  "blocking_errors": []
+}

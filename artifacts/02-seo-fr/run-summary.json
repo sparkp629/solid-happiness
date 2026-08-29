@@ -1,0 +1,12 @@
+{
+  "run_id": "fr-pilot-20260829T1637Z",
+  "raw_response_count": 38,
+  "manifest_count": 38,
+  "match_observation_count": 675,
+  "question_observation_count": 700,
+  "serp_keyword_count": 8,
+  "serp_observation_count": 336,
+  "overlap_pair_count": 28,
+  "provisional_cluster_count": 6,
+  "status": "PASSED_TECHNICAL"
+}

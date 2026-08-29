@@ -1,0 +1,293 @@
+{
+  "ads_metrics": {
+    "competition": 1,
+    "cpc": 0.79,
+    "impressions": 34600,
+    "keyword_id": 100754047,
+    "provider_id": 1,
+    "search_date": "2026-07-13",
+    "volume": 12100
+  },
+  "errors": [],
+  "keyword": "qamis",
+  "seo_metrics": {
+    "allintitle_count": 52600,
+    "keyword_count": 6527,
+    "keyword_visibility_index": 28.37,
+    "kgr": 52.6,
+    "results_count": 199,
+    "volume": 1000
+  },
+  "serp": {
+    "failure_reason": null,
+    "keyword": "qamis",
+    "response_code": null,
+    "response_time": "2.608 secs",
+    "result_count": 26,
+    "results": {
+      "serp": [
+        {
+          "description": "NA",
+          "domain_gmb_bl": 402,
+          "dvi": 85,
+          "position": 1,
+          "rdvi": 85,
+          "root_domain_gmb_bl": 667,
+          "title": "NA",
+          "url": "https://fr.wikipedia.org/wiki/Qamis"
+        },
+        {
+          "description": "NA",
+          "domain_gmb_bl": 0,
+          "dvi": 39,
+          "position": 2,
+          "rdvi": 39,
+          "root_domain_gmb_bl": 1,
+          "title": "NA",
+          "url": "https://www.my-qamis.com/"
+        },
+        {
+          "description": "Large choix de qamis et vêtements pour homme musulman sur notre site de mode, livraison de qamis et abayas aid et ramadan en France en 48h gratuite des 60 ...",
+          "domain_gmb_bl": 0,
+          "dvi": 48,
+          "position": 3,
+          "rdvi": 48,
+          "root_domain_gmb_bl": 0,
+          "title": "Qamis homme - Brentiny Paris",
+          "url": "https://www.brentinyparis.com/fr/792-qamis-homme"
+        },
+        {
+          "description": "Le qamis est devenu un vêtement essentiel pour l'homme musulman. Cette tenue traditionnelle en tissu léger et fluide trouve sa place dans le quotidien tout ...",
+          "domain_gmb_bl": 0,
+          "dvi": 29,
+          "position": 4,
+          "rdvi": 29,
+          "root_domain_gmb_bl": 0,
+          "title": "Qamis Noujoum - Une collection moderne en tissu premium",
+          "url": "https://noujoum-store.com/fr/qamis/"
+        },
+        {
+          "description": "Le qamis homme, aussi appelé kamis, est une tunique islamique ample, souvent portée au-dessus des chevilles, symbole de pudeur et de respect de l'awra de l' ...",
+          "domain_gmb_bl": 2,
+          "dvi": 37,
+          "position": 5,
+          "rdvi": 37,
+          "root_domain_gmb_bl": 2,
+          "title": "Qamis Homme Musulman – Élégance, Confort et ... - Al Hidayah",
+          "url": "https://www.alhidayah.fr/347-qamis"
+        },
+        {
+          "description": "Le qamis blanc est un vêtement simple. Les détails sont donc particulièrement importants sur ce type de qamis. Tissu satiné, col, poches, boutons, broderie etc.",
+          "domain_gmb_bl": 1,
+          "dvi": 50,
+          "position": 6,
+          "rdvi": 50,
+          "root_domain_gmb_bl": 1,
+          "title": "Qamis blanc, Quamis blanc, Kamis blanc Loqman by ...",
+          "url": "https://neyssa-shop.com/fr/284-qamis-blanc"
+        },
+        {
+          "description": "Notre boutique de qamis vous propose un large choix de vêtements pour homme musulman. Le kamis est un vêtement noble qui reflète l'islam.",
+          "domain_gmb_bl": 1,
+          "dvi": 34,
+          "position": 7,
+          "rdvi": 34,
+          "root_domain_gmb_bl": 1,
+          "title": "Qamis : Découvrez notre sélection de vêtements pour ...",
+          "url": "https://www.almastour.com/fr/42-qamis"
+        },
+        {
+          "description": "Le qamis, qu'on peut également orthographier kamis, est un vêtement qu'on attribue à la tradition musulmane. Découvrez notre sélection !",
+          "domain_gmb_bl": 1,
+          "dvi": 36,
+          "position": 8,
+          "rdvi": 36,
+          "root_domain_gmb_bl": 1,
+          "title": "Qamis homme | Le vêtement musulman par excellence",
+          "url": "https://www.librairie-le-savoir.com/342-qamis"
+        },
+        {
+          "description": "il y a 17 heures — Un qamis est une tunique traditionnelle portée par les hommes dans certains pays arabes et musulmans. Il s'agit d'un vêtement issu de la culture ...",
+          "domain_gmb_bl": 0,
+          "dvi": 54,
+          "position": 9,
+          "rdvi": 54,
+          "root_domain_gmb_bl": 0,
+          "title": "C'est quoi un qamis ?",
+          "url": "https://www.lejdd.fr/culture/quest-ce-quun-qamis-160394"
+        },
+        {
+          "description": "Qamis saoudien, émirati, pakistanais, marocain et coffrets cadeaux personnalisés. Livraison express 24h, noté 4,9/5 avis +20 000 clients satisfaits.",
+          "domain_gmb_bl": 0,
+          "dvi": 32,
+          "position": 10,
+          "rdvi": 32,
+          "root_domain_gmb_bl": 0,
+          "title": "My Qamis Homme : Qamis Premium & Coffrets Cadeaux",
+          "url": "https://www.my-qamis-homme.com/"
+        },
+        {
+          "description": "Le Qamis, le vêtement pour le musulman : Nous proposons des qamis de qualité issus de marques renommées comme Ikaf, Lawung, Al Ameer, Al Haramein, As Safa, Qaba ...",
+          "domain_gmb_bl": 1,
+          "dvi": 32,
+          "position": 11,
+          "rdvi": 32,
+          "root_domain_gmb_bl": 1,
+          "title": "Qamis Homme : Notre sélection de Kamis élégants",
+          "url": "https://www.avenuedumuslim.com/fr/38-qamis"
+        },
+        {
+          "description": "Notre collection met en avant différents styles de qamis marocain, jabador marocain, ensembles brodés, tenues blanches, vertes, dorées ou argentées, afin de ...",
+          "domain_gmb_bl": 1,
+          "dvi": 40,
+          "position": 12,
+          "rdvi": 40,
+          "root_domain_gmb_bl": 1,
+          "title": "Qamis Homme – Élégance et Tradition pour Toutes les ...",
+          "url": "https://missindya.fr/102-qamis"
+        },
+        {
+          "description": "Le qamis saoudien se caractérise par sa coupe droite et fluide. Généralement blanc ou dans des tons neutres, il arbore un col officier simple. Ce style ...",
+          "domain_gmb_bl": 1,
+          "dvi": 33,
+          "position": 13,
+          "rdvi": 33,
+          "root_domain_gmb_bl": 1,
+          "title": "Qamis Mastour | Achetez votre kamis homme élégant & bien ...",
+          "url": "https://www.qamis-mastour.com/"
+        },
+        {
+          "description": "Le prix et d'autres détails peuvent varier en fonction de la taille et de la couleur du produit. Peignoir À Manches Courtes Pour Hommes Robe De Prière Musulmane ...",
+          "domain_gmb_bl": 5527,
+          "dvi": 75,
+          "position": 14,
+          "rdvi": 75,
+          "root_domain_gmb_bl": 5544,
+          "title": "Qamis",
+          "url": "https://www.amazon.fr/qamis/s?k=qamis"
+        },
+        {
+          "description": "Achetez votre qamis homme dans une boutique qui connaît ses coupes. Guide des tailles du 52 au 62, expédition 24 h, 4× sans frais, conseil par e-mail.",
+          "domain_gmb_bl": 0,
+          "dvi": 28,
+          "position": 15,
+          "rdvi": 28,
+          "root_domain_gmb_bl": 0,
+          "title": "Mon Qamis Homme : la boutique experte du qamis et de l ...",
+          "url": "https://www.mon-qamis-homme.com/"
+        },
+        {
+          "description": "QAMIS HOMME ; Collection père fils Loqman by Neyssa · Matching Thobes And Abaya · Luxury Embellished Thobe For Party ; Qamis Emirati quamis Emirati, Kamis Emirati ...",
+          "domain_gmb_bl": 0,
+          "dvi": 53,
+          "position": 16,
+          "rdvi": 73,
+          "root_domain_gmb_bl": 12,
+          "title": "19 idées de QAMIS HOMME | qamis homme, vêtement ...",
+          "url": "https://in.pinterest.com/neyssa_shop/qamis-homme/"
+        },
+        {
+          "description": "Sélection de vêtements pour homme, qamis long, court, prêt à porter, sarouels, ensemble, exclusivités de la marque Qaba'il. Vous trouverez aussi une sélection ...",
+          "domain_gmb_bl": 0,
+          "dvi": 40,
+          "position": 17,
+          "rdvi": 40,
+          "root_domain_gmb_bl": 0,
+          "title": "Homme | Qamis, Prêt à porter, Haut, Accessoires",
+          "url": "https://www.nabira.fr/213-homme"
+        },
+        {
+          "description": "C'est le vêtement traditionnel des Émirats arabes unis, de Dubai à Sharjah. Il est aussi porté dans une partie du mashriq et ressemble sensiblement au qamis ...",
+          "domain_gmb_bl": 1,
+          "dvi": 50,
+          "position": 18,
+          "rdvi": 50,
+          "root_domain_gmb_bl": 1,
+          "title": "Qamis Emirati",
+          "url": "https://neyssa-shop.com/fr/287-qamis-emirati"
+        },
+        {
+          "description": "NA",
+          "domain_gmb_bl": 1,
+          "dvi": 29,
+          "position": 19,
+          "rdvi": 29,
+          "root_domain_gmb_bl": 1,
+          "title": "Ibn Musa (Showroom sur rendez-vous)",
+          "url": "https://www.ibnmusa.fr/"
+        },
+        {
+          "description": "Qamis & Gandoura ; Qamis long emirati dubai homme · 42,90 € ; Qamis Amir Qaba'il · 59,90 € ; Qamis long Sultan Qaba'il · 59,90 € ; Qamis satiné Aawoe manches courtes.",
+          "domain_gmb_bl": 1,
+          "dvi": 34,
+          "position": 20,
+          "rdvi": 34,
+          "root_domain_gmb_bl": 1,
+          "title": "Découvrez notre sélection de qamis pour hommes - Mimoza store",
+          "url": "https://www.mimoza-store.com/fr/36-qamis-gandoura"
+        },
+        {
+          "description": "Chez Al Layl, nous nous engageons à proposer des qamis homme de qualité, adaptés à différents styles, tout en restant confortables à porter. L'objectif est ...",
+          "domain_gmb_bl": 0,
+          "dvi": 16,
+          "position": 21,
+          "rdvi": 16,
+          "root_domain_gmb_bl": 0,
+          "title": "Qamis homme élégant : Une sélection de qamis de qualité",
+          "url": "https://allaylstore.com/fr/collections/qamis-homme"
+        },
+        {
+          "description": "Découvrez les plus beaux qamis homme sur notre site web : des qamis saoudien, qamis émirati ou qamis encore jogging. Vous aussi soyez élégant avec votre ...",
+          "domain_gmb_bl": 1,
+          "dvi": 39,
+          "position": 22,
+          "rdvi": 39,
+          "root_domain_gmb_bl": 1,
+          "title": "Qamis - le vêtement islamique masculin à la mode",
+          "url": "https://sounnahstore.com/fr/60-qamis"
+        },
+        {
+          "description": "Le qamis est un vêtement islamique traditionnel et intemporel, adopté à travers le monde musulman sous différentes formes et appellations. Selon les régions et ...",
+          "domain_gmb_bl": 0,
+          "dvi": 11,
+          "position": 23,
+          "rdvi": 11,
+          "root_domain_gmb_bl": 0,
+          "title": "Qamis homme",
+          "url": "https://www.qamismen.com/"
+        },
+        {
+          "description": "Mqamis – L'élégance du Qamis, la qualité sans compromis. Découvrez une sélection exclusive de qamis haut de gamme, conçus avec des tissus premium et des ...",
+          "domain_gmb_bl": 0,
+          "dvi": 19,
+          "position": 24,
+          "rdvi": 19,
+          "root_domain_gmb_bl": 0,
+          "title": "Mqamis – Qamis haut de gamme & sur-mesure pour hommes ...",
+          "url": "https://mqamis.com/"
+        },
+        {
+          "description": "Qamis homme sélectionnés pour leur qualité artisanale — modèles saoudien, emirati et qatari. Livraison gratuite en France et Belgique.",
+          "domain_gmb_bl": 2,
+          "dvi": 36,
+          "position": 25,
+          "rdvi": 36,
+          "root_domain_gmb_bl": 2,
+          "title": "Qamis Homme | Qamis Saoudien, Emirati, Qatari",
+          "url": "https://mudaparis.fr/collections/qamis-by-mudaparis"
+        },
+        {
+          "description": "Découvrez la collection de Qamis ZAYDÎN : plusieurs modèles adaptés pour tous, différentes marques et coloris, qamis manches courtes ou manches longues.",
+          "domain_gmb_bl": 1,
+          "dvi": 5,
+          "position": 26,
+          "rdvi": 5,
+          "root_domain_gmb_bl": 1,
+          "title": "Collection Qamis Homme – Élégance & Tradition signées ...",
+          "url": "https://zaydin.fr/collections/qamis-homme"
+        }
+      ],
+      "serp_date": "2026-08-24"
+    }
+  }
+}

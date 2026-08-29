@@ -1,0 +1,11 @@
+fact_id,label,value,knowledge_status,proof_reference,owner,publication_status
+brand.official_url,URL officielle de la marque,https://ismcouture.com,DECISION_HUMAINE,inputs/merchant/brand.csv,Commanditaire,DOCUMENTE
+catalog.sku,Catalogue et SKU,,INFORMATION_MANQUANTE,,Commerçant,BLOQUANT
+catalog.price,Prix réels par SKU,,INFORMATION_MANQUANTE,,Commerçant,BLOQUANT
+economics.margin,Coûts et marge par SKU,,INFORMATION_MANQUANTE,,Commerçant,BLOQUANT
+operations.stock,Stocks par SKU,,INFORMATION_MANQUANTE,,Commerçant,BLOQUANT
+operations.capacity,Capacité de confection,,INFORMATION_MANQUANTE,,Commerçant,BLOQUANT
+operations.delays,Délais de confection et livraison,,INFORMATION_MANQUANTE,,Commerçant,BLOQUANT
+policies.returns,Politique de retour,,INFORMATION_MANQUANTE,,Commerçant,BLOQUANT
+policies.guarantee,Garantie réellement proposée,,INFORMATION_MANQUANTE,,Commerçant,BLOQUANT
+proofs.commercial,Preuves commerciales qualifiées,,INFORMATION_MANQUANTE,,Commanditaire et commerçant,BLOQUANT

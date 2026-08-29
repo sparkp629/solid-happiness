@@ -1,0 +1,20 @@
+{
+  "collected_at": "2026-08-29T16:59:37.233490+00:00",
+  "duration_ms": 4086,
+  "endpoint": "/keywords/overview",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "keyword": "jilbab",
+    "requested_data": [
+      "metrics",
+      "serp"
+    ]
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-overview-cf72ca1e336d.json",
+  "raw_sha256": "68068dad4a7f2b4d3332115d5453842298100ea3257d54b03de48f120aa64c7e",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

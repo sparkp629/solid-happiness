@@ -1,0 +1,27 @@
+{
+  "collected_at": "2026-08-29T16:47:23.013236+00:00",
+  "duration_ms": 2825,
+  "endpoint": "/keywords/find",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "exact_match": false,
+    "keep_seed": true,
+    "keyword": "khimar",
+    "keywords_sources": [
+      "serp",
+      "questions",
+      "highlights"
+    ],
+    "lineCount": 200,
+    "order": "desc",
+    "order_by": "volume",
+    "page": 1
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-find-255b78733947.json",
+  "raw_sha256": "18123b6bd597fdb91662e2b9d385c7a8a31540bbf3905ba2d1457f3fa8f160f5",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

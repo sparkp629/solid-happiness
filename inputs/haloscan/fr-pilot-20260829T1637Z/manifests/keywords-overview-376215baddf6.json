@@ -1,0 +1,20 @@
+{
+  "collected_at": "2026-08-29T16:49:32.748176+00:00",
+  "duration_ms": 3732,
+  "endpoint": "/keywords/overview",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "keyword": "qamis",
+    "requested_data": [
+      "metrics",
+      "serp"
+    ]
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-overview-376215baddf6.json",
+  "raw_sha256": "c4508b1dae4de198b0fc5029202394eb5b89b831f42a502370bc6b59f4b077d0",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

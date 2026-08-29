@@ -1,0 +1,27 @@
+{
+  "Copy avancée.md": {
+    "canonical": "Copy.md",
+    "status": "ALIAS_HISTORIQUE_CONFIRME",
+    "reason": "Le contenu des techniques de persuasion est désormais dans Copy.md."
+  },
+  "4bulldozer.md": {
+    "canonical": "4 - bulldozer.md",
+    "status": "ALIAS_DECLARE",
+    "reason": "Divergence historique de nom."
+  },
+  "variantes.md": {
+    "canonical": "5 bulldozer et variantes.md",
+    "status": "ALIAS_DECLARE",
+    "reason": "Divergence historique de nom."
+  },
+  "6 Final Prompt Variantes.md": {
+    "canonical": "Final-Prompt-Variante.md",
+    "status": "ALIAS_DECLARE",
+    "reason": "Divergence historique de nom."
+  },
+  "2bulldozer-ismcouture.md#L173-L432": {
+    "canonical": "5 bulldozer et variantes.md",
+    "status": "DECISION_HUMAINE_CONFIRMEE",
+    "reason": "Bloc source de la nomenclature, clarifié dans le fichier 5."
+  }
+}

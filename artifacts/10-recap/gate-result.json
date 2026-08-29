@@ -1,0 +1,21 @@
+{
+  "gate": 10,
+  "status": "RECAP_COMPLETE_PRODUCTION_NOT_ORDERED",
+  "human_approval": "NOT_REQUIRED_FOR_ANALYSIS",
+  "recap_sha256": "19227eb12c08752565e7ef079f84375f70feca2b32bc789454f828991f39e4a1",
+  "page_idea_lengths": {
+    "HOME": 197,
+    "PILLAR-F": 183,
+    "CAT-ABAYA": 208,
+    "CAT-JILBAB": 185,
+    "CAT-KHIMAR": 179,
+    "PILLAR-H": 200,
+    "CAT-QAMIS": 163,
+    "CAT-DJELLABA": 171
+  },
+  "max_page_idea_length": 208,
+  "production_allowed": false,
+  "production_requirement": "Ordre humain explicite ultérieur avec périmètre; les bloqueurs doivent rester visibles.",
+  "blocking_errors": [],
+  "open_production_blockers": 5
+}

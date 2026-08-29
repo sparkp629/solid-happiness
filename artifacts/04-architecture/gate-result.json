@@ -1,0 +1,13 @@
+{
+  "gate": 4,
+  "status": "PASSED_TECHNICAL",
+  "human_approval": "NOT_REQUIRED",
+  "site_count": 1,
+  "primary_page_count": 8,
+  "bofu_blocked_pages": 5,
+  "blocking_errors": [],
+  "warnings": [
+    "Mapper les URLs WooCommerce existantes avant implémentation.",
+    "Les pages catégories restent sans claims produit tant que le catalogue manque."
+  ]
+}

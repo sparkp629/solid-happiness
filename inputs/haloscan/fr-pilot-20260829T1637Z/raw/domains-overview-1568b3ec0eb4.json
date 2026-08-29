@@ -1,0 +1,169 @@
+{
+  "best_keywords": {
+    "errorCode": "NO_RESULT",
+    "filtered_result_count": 0,
+    "results": [],
+    "total_result_count": 0
+  },
+  "best_pages": {
+    "failure_reason": null,
+    "mode": "root",
+    "response_code": null,
+    "response_time": "1.257 secs",
+    "results": [],
+    "site": "ismcouture.com"
+  },
+  "categories": {
+    "failure_reason": null,
+    "input": "ismcouture.com",
+    "mode": "root",
+    "original_input": "ismcouture.com",
+    "response_code": null,
+    "response_time": "1.237 secs",
+    "results": {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "label": "Musique pop",
+                  "name": "Pop Music",
+                  "value": 1
+                }
+              ],
+              "label": "Musique et Audio",
+              "name": "Music & Audio",
+              "value": 1
+            }
+          ],
+          "label": "Arts et divertissement",
+          "name": "Arts & Entertainment",
+          "value": 1
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "label": "Enseignement des langues",
+                  "name": "Language Education",
+                  "value": 1
+                }
+              ],
+              "label": "Enseignement et formation",
+              "name": "Education & Training",
+              "value": 1
+            }
+          ],
+          "label": "Emplois et éducation",
+          "name": "Jobs & Education",
+          "value": 1
+        },
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "label": "Dictionnaires",
+                  "name": "Dictionaries",
+                  "value": 1
+                }
+              ],
+              "label": "Ressources et supports de référence",
+              "name": "Reference Materials & Resources",
+              "value": 1
+            }
+          ],
+          "label": "Informations, médias et publications",
+          "name": "News, Media & Publications",
+          "value": 1
+        }
+      ],
+      "label": "ROOT",
+      "name": "ROOT",
+      "value": 3
+    },
+    "topCategories": [
+      {
+        "label": "Arts et divertissement",
+        "level": 1,
+        "name": "Arts & Entertainment",
+        "percent": "33.33%",
+        "value": 1
+      },
+      {
+        "label": "Musique et Audio",
+        "level": 2,
+        "name": "Music & Audio",
+        "percent": "33.33%",
+        "value": 1
+      },
+      {
+        "label": "Musique pop",
+        "level": 3,
+        "name": "Pop Music",
+        "percent": "33.33%",
+        "value": 1
+      },
+      {
+        "label": "Emplois et éducation",
+        "level": 1,
+        "name": "Jobs & Education",
+        "percent": "33.33%",
+        "value": 1
+      },
+      {
+        "label": "Enseignement et formation",
+        "level": 2,
+        "name": "Education & Training",
+        "percent": "33.33%",
+        "value": 1
+      },
+      {
+        "label": "Enseignement des langues",
+        "level": 3,
+        "name": "Language Education",
+        "percent": "33.33%",
+        "value": 1
+      },
+      {
+        "label": "Informations, médias et publications",
+        "level": 1,
+        "name": "News, Media & Publications",
+        "percent": "33.33%",
+        "value": 1
+      },
+      {
+        "label": "Ressources et supports de référence",
+        "level": 2,
+        "name": "Reference Materials & Resources",
+        "percent": "33.33%",
+        "value": 1
+      },
+      {
+        "label": "Dictionnaires",
+        "level": 3,
+        "name": "Dictionaries",
+        "percent": "33.33%",
+        "value": 1
+      }
+    ]
+  },
+  "errors": [
+    {
+      "errorCode": "NO_RESULT",
+      "requested_data": "best_keywords"
+    }
+  ],
+  "input": "ismcouture.com",
+  "metrics": {
+    "failure_reason": null,
+    "mode": "root",
+    "response_code": null,
+    "response_time": "0.9925 secs",
+    "site": "ismcouture.com",
+    "stats": {}
+  },
+  "mode": "root"
+}

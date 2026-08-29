@@ -1,0 +1,24 @@
+{
+  "collected_at": "2026-08-29T16:39:26.196431+00:00",
+  "duration_ms": 2776,
+  "endpoint": "/domains/overview",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "input": "ismcouture.com",
+    "lang": "fr",
+    "mode": "root",
+    "requested_data": [
+      "metrics",
+      "categories",
+      "best_keywords",
+      "best_pages"
+    ]
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/domains-overview-1568b3ec0eb4.json",
+  "raw_sha256": "10d5f070cb5e85c727f88b9bf1f363f37e118bdac1720b34bc59dec9299468bb",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

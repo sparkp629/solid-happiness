@@ -1,0 +1,22 @@
+{
+  "collected_at": "2026-08-29T17:01:55.337565+00:00",
+  "duration_ms": 4166,
+  "endpoint": "/keywords/questions",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "exact_match": false,
+    "keep_only_paa": false,
+    "keyword": "tenue musulmane",
+    "lineCount": 100,
+    "order": "desc",
+    "order_by": "volume",
+    "page": 1
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-questions-f50d06d438c2.json",
+  "raw_sha256": "b9b1e7f4d824170f04878b4022520f471ffb62e23bccb27ae208c074052d9664",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

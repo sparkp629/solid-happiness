@@ -1,0 +1,6 @@
+id,review,severity,issue,resolution_owner,earliest_gate_affected
+B-FACT-001,factuelle,BLOCKER_PRODUCTION,"Catalogue, matières, tailles, prix, stocks et preuves produit absents",Commerçant via affilié,1
+B-REL-001,religieuse,BLOCKER_CLAIMS_RELIGIEUX,Sources autorisées et validation indépendante absentes,Commanditaire + réviseur compétent,9
+B-OPS-001,operationnelle,BLOCKER_PRODUCTION,"Capacité, délais, livraison, retours, SAV et garantie inconnus",Commerçant via affilié,1
+B-TECH-001,technique,BLOCKER_PRODUCTION,"Mapping URLs existantes, implémentation, preview et tests absents",Développement futur,11
+B-RIGHTS-001,factuelle,BLOCKER_PREUVE_SOCIALE,"Droits, consentements et portée des uploads non qualifiés",Affilié/commerçant,1

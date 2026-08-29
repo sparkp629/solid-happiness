@@ -1,0 +1,33 @@
+{
+  "gate": 2,
+  "status": "PASSED_TECHNICAL",
+  "human_approval": "NOT_REQUIRED",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "scope": "SEO France sans validation commerciale produit",
+  "inputs": [
+    "inputs/haloscan/seeds-fr.json",
+    "inputs/haloscan/fr-pilot-20260829T1637Z/raw",
+    "inputs/haloscan/fr-pilot-20260829T1637Z/manifests"
+  ],
+  "outputs": [
+    "keywords.csv",
+    "questions.csv",
+    "serp-observations.csv",
+    "serp-overlap.csv",
+    "clusters.csv",
+    "intentions.md",
+    "questions-summary.md",
+    "question-filter-stats.json",
+    "hypothesis-tests.md",
+    "limits.md",
+    "report-seo-fr.md"
+  ],
+  "blocking_errors": [],
+  "warnings": [
+    "La porte 1 est différée pour SEO seulement.",
+    "Les six clusters ne sont pas encore des segments/personas.",
+    "Aucune psychologie profonde n’est prouvée par le SEO.",
+    "Le catalogue et les capacités produit restent inconnus.",
+    "Le endpoint questions contient beaucoup de bruit ; seules les lignes lexicalement directes sont résumées."
+  ]
+}

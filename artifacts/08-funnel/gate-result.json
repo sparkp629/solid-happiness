@@ -1,0 +1,12 @@
+{
+  "gate": 8,
+  "status": "PASSED_TECHNICAL",
+  "human_approval": "NOT_REQUIRED",
+  "active_non_personal_form_count": 1,
+  "disabled_personal_form_count": 2,
+  "urgency_count": 0,
+  "blocking_errors": [],
+  "warnings": [
+    "BOFU et formulaires personnels restent désactivés."
+  ]
+}

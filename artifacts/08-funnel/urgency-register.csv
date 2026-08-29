@@ -1,0 +1,9 @@
+page_id,urgency_type,operational_source,status,allowed_copy
+HOME,NONE,NONE,INTERDITE_SANS_FAIT,Aucune urgence affichée
+PILLAR-F,NONE,NONE,INTERDITE_SANS_FAIT,Aucune urgence affichée
+CAT-ABAYA,NONE,NONE,INTERDITE_SANS_FAIT,Aucune urgence affichée
+CAT-JILBAB,NONE,NONE,INTERDITE_SANS_FAIT,Aucune urgence affichée
+CAT-KHIMAR,NONE,NONE,INTERDITE_SANS_FAIT,Aucune urgence affichée
+PILLAR-H,NONE,NONE,INTERDITE_SANS_FAIT,Aucune urgence affichée
+CAT-QAMIS,NONE,NONE,INTERDITE_SANS_FAIT,Aucune urgence affichée
+CAT-DJELLABA,NONE,NONE,INTERDITE_SANS_FAIT,Aucune urgence affichée

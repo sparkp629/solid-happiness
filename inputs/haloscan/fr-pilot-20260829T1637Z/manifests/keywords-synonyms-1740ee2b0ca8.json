@@ -1,0 +1,21 @@
+{
+  "collected_at": "2026-08-29T16:43:24.035883+00:00",
+  "duration_ms": 4853,
+  "endpoint": "/keywords/synonyms",
+  "language": "fr",
+  "market": "France",
+  "method": "POST",
+  "openapi_commit": "9eb4e380ba0a4861358ee588474b6e10f6670b28",
+  "parameters": {
+    "exact_match": false,
+    "keyword": "mode islamique",
+    "lineCount": 100,
+    "order": "desc",
+    "order_by": "volume",
+    "page": 1
+  },
+  "raw_path": "inputs/haloscan/fr-pilot-20260829T1637Z/raw/keywords-synonyms-1740ee2b0ca8.json",
+  "raw_sha256": "54da73526914865395ea26e7a8cebb31936ef9153cdf2ffee50d3c17b5776e9d",
+  "run_id": "fr-pilot-20260829T1637Z",
+  "status_code": 201
+}

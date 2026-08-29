@@ -1,0 +1,7 @@
+cluster_id,label,seeds,dominant_intent,awareness_tendency,evidence,confidence
+CL-GEN-FEMME,Mode musulmane/modeste femme,mode islamique|tenue musulmane|vêtement femme voilée,"Mixte découverte de boutiques, catégories et inspiration",Solution Aware,Jaccard top10 0.462 à 0.500 entre les trois requêtes,FORTE
+CL-ABAYA,Abaya,abaya,Mixte définition + catégorie e-commerce,Problem/Solution Aware vers Product Aware,"SERP top10 mêlant dictionnaires, presse et boutiques; volume SEO 27600",FORTE
+CL-JILBAB,Jilbab,jilbab,Produit/catégorie avec variantes de coupe et matière,Product Aware,"Variantes jilbab 1 pièce, 2 pièces, soie de Médine; SERP dédiée",FORTE
+CL-KHIMAR,Khimar,khimar,"Produit/catégorie avec variantes de nombre de voiles, longueur et prix",Product Aware,"Variantes khimar 3 voiles, pas cher, court, 2 voiles; SERP dédiée",FORTE
+CL-QAMIS,Qamis homme,qamis|qamis homme,Mixte définition + catégorie e-commerce masculine,Solution/Product Aware,Wikipédia puis nombreuses boutiques; qamis homme volume 8200 dans match,FORTE
+CL-DJELLABA-H,Djellaba homme,djellaba homme,Catégorie e-commerce transactionnelle,Product Aware,SERP dominée par catégories/marketplaces; indicateur si_trans=true,FORTE

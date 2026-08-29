@@ -1,0 +1,9 @@
+claim_id,claim,status,proof_owner,proof_reference,source_basis
+CLAIM-001,Positionnement haut de gamme / luxe,INTERDITE_FAUTE_PREUVE,A_ATTRIBUER,,Sources stratégiques/créatives uniquement
+CLAIM-002,Qualité haute couture ou irréprochable,INTERDITE_FAUTE_PREUVE,A_ATTRIBUER,,Sources stratégiques/créatives uniquement
+CLAIM-003,Des centaines de clients depuis 2022,INTERDITE_FAUTE_PREUVE,A_ATTRIBUER,,Sources stratégiques/créatives uniquement
+CLAIM-004,Hausse de prix de 300 à 400 %,INTERDITE_FAUTE_PREUVE,A_ATTRIBUER,,Sources stratégiques/créatives uniquement
+CLAIM-005,Pochette en cuir incluse,INTERDITE_FAUTE_PREUVE,A_ATTRIBUER,,Sources stratégiques/créatives uniquement
+CLAIM-006,Paiement fractionné disponible,INTERDITE_FAUTE_PREUVE,A_ATTRIBUER,,Sources stratégiques/créatives uniquement
+CLAIM-007,Garantie ou absence de risque,INTERDITE_FAUTE_PREUVE,A_ATTRIBUER,,Sources stratégiques/créatives uniquement
+CLAIM-008,"Urgence liée au stock, à la capacité ou à une date",INTERDITE_FAUTE_PREUVE,A_ATTRIBUER,,Sources stratégiques/créatives uniquement
