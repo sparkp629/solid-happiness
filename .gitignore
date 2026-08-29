@@ -1,1 +1,8 @@
 .env
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+# Fichiers contenant potentiellement des secrets
+.env
+.env.*
