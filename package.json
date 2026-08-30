@@ -1,0 +1,10 @@
+{
+  "name": "ismcouture-preview",
+  "private": true,
+  "version": "0.1.0",
+  "scripts": {
+    "build": "python scripts/build_site.py",
+    "preview": "python -m scripts.serve_site --host 0.0.0.0 --port 4173",
+    "test": "python -m pytest -q"
+  }
+}

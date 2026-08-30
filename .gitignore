@@ -11,3 +11,7 @@ __pycache__/
 
 # Artefacts locaux temporaires
 *.log
+
+# Build statique
+dist/
+.vercel/

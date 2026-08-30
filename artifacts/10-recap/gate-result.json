@@ -1,8 +1,8 @@
 {
   "gate": 10,
-  "status": "RECAP_COMPLETE_PRODUCTION_NOT_ORDERED",
+  "status": "PREVIEW_BUILD_AUTHORIZED_PRODUCTION_NOT_ORDERED",
   "human_approval": "NOT_REQUIRED_FOR_ANALYSIS",
-  "recap_sha256": "19227eb12c08752565e7ef079f84375f70feca2b32bc789454f828991f39e4a1",
+  "recap_sha256": "e987007d8e3da89820d6bd7d5005881cb84b00152495718e5029c782d5caa563",
   "page_idea_lengths": {
     "HOME": 197,
     "PILLAR-F": 183,
