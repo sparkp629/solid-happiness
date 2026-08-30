@@ -18,7 +18,7 @@ L’absence de réponse ne vaut jamais ordre de production.
 ## Décisions humaines confirmées
 
 - Le marché francophone est traité avant l’international.
-- L'URL officielle confirmée humainement est `https://ismcouture.com`.
+- L'URL officielle du commerçant confirmée humainement est `https://ismcouture.com`. Elle avait été prise à tort pour le domaine du projet : le domaine du site affilié reste à choisir.
 - Le compte Instagram officiel confirmé est `https://www.instagram.com/ismcouture/`.
 - L'utilisateur, affilié Ismcouture, confirme les informations transmises par le commerçant et approuve les portes.
 - L'analyse des fichiers `uploads/` est autorisée pour exploitation, sous réserve de ne pas inventer leurs droits, consentements ou portée probatoire.
@@ -124,8 +124,9 @@ Protocole : `inputs/haloscan/README.md`. Base API documentée : `https://api.hal
 - Porte 7 : `PASSED_WITH_PUBLICATION_BLOCKS` — 8 textes de travail et titres, tous non publiables en l'état.
 - Porte 8 : `PASSED_TECHNICAL` — funnel sans urgence, formulaires personnels désactivés et analytics documentés.
 - Porte 9 : `COMPLETE_WITH_BLOCKERS_ESCALATED_TO_RECAP` — 7 revues et 5 bloqueurs de production.
-- Porte 10 : `RECAP_COMPLETE_PRODUCTION_NOT_ORDERED` — `Recap.md` final généré et vérifié.
-- Production : `NON_AUTORISEE`, interdite sans ordre humain explicite.
+- Porte 10 : `RECAP_AND_EXPERIMENT_STRATEGY_COMPLETE_PRODUCTION_NOT_ORDERED` — `Recap.md` final complété avec la qualification des captures WhatsApp, la fourchette exploratoire de 100 à 500 €, neuf A/B tests et leurs garde-fous. Les captures restent déclaratives et non publiables comme preuves.
+- Build et preview Vercel : `AUTORISES` par le commanditaire le 2026-08-29. Le prototype statique et le workflow de preview sont créés ; le workflow doit fournir l'URL sur la pull request avec les secrets GitHub.
+- Production : `NON_AUTORISEE`, interdite sans un nouvel ordre humain explicite après examen des aperçus.
 
 ## Instruction de reprise
 

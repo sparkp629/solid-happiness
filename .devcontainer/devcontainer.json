@@ -1,9 +1,14 @@
 {
-  "forwardPorts": [8000],
+  "forwardPorts": [4173, 8000],
   "portsAttributes": {
+    "4173": {
+      "label": "Aperçu site affilié",
+      "onAutoForward": "openBrowser"
+    },
     "8000": {
       "label": "Upload fichiers",
       "onAutoForward": "openBrowser"
     }
-  }
+  },
+  "postStartCommand": "bash -lc 'nohup npm run preview > /tmp/ismcouture-preview.log 2>&1 &'"
 }

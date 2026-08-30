@@ -1,4 +1,5 @@
 from pathlib import Path
+import csv
 
 import pytest
 
@@ -18,3 +19,16 @@ def test_recap_never_authorizes_production_without_explicit_order(tmp_path: Path
 
     assert production_allowed(recap, explicit_production_order=False) is False
     assert production_allowed(recap, explicit_production_order=True) is True
+
+
+def test_published_recap_mirrors_gate_artifact() -> None:
+    assert Path("Recap.md").read_bytes() == Path("artifacts/10-recap/Recap.md").read_bytes()
+
+
+def test_experiment_register_has_nine_unique_testable_entries() -> None:
+    with Path("artifacts/08-funnel/experimentation-plan.csv").open(encoding="utf-8", newline="") as stream:
+        rows = list(csv.DictReader(stream))
+
+    assert len(rows) == 9
+    assert len({row["id"] for row in rows}) == 9
+    assert all(row["primary_metric"] and row["guardrail"] and row["decision_rule"] for row in rows)

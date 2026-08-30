@@ -1,13 +1,14 @@
 # Recap.md — Projet Ismcouture
 
-Statut : `ANALYSE_COMPLETE — PRODUCTION_NON_ORDONNEE`  
-Marché : France / francophone  
-Domaine retenu : `ismcouture.com`  
+Statut : `BUILD_APERCU_AUTORISE — PRODUCTION_NON_ORDONNEE`
+Marché : France / francophone
+Domaine commerçant : `ismcouture.com`
+Domaine du site affilié : `A_CHOISIR`
 Run SEO : `fr-pilot-20260829T1637Z`
 
 ## 1. Décision générale
 
-Le projet doit utiliser **un seul site**, `ismcouture.com`, organisé autour de pages distinctes. Les données ne justifient pas plusieurs domaines : la marque, la langue et l’univers commercial restent communs. Les différences observées concernent les intentions et familles de produits ; elles se traitent par l’architecture des pages et le maillage interne.
+Le projet doit utiliser **un seul site affilié**, organisé autour de pages distinctes. Son domaine reste à choisir. `ismcouture.com` appartient au commerçant : il peut être la destination des liens affiliés, mais ne doit pas être présenté comme le domaine du prototype. Les différences d'intention et de famille de produits se traitent par les pages et le maillage interne, pas par plusieurs domaines affiliés.
 
 L’analyse a testé neuf segments/secrets candidats. Elle en retient sept, en rejette un et en fusionne un. Les croyances intérieures restent des hypothèses, car le SEO ne prouve pas la psychologie profonde d’un client.
 
@@ -176,7 +177,7 @@ Risques principaux : inventer une croyance intime, transformer une hypothèse en
 
 ### Offre actuelle utilisable
 
-Aucune offre commerciale nouvelle n’est validée. Le seul véhicule immédiatement admissible est un **guide d’orientation gratuit intégré aux pages**, sans formulaire obligatoire.
+Aucune offre commerciale nouvelle n’est validée. Le seul véhicule immédiatement admissible est un **guide d’orientation gratuit intégré aux pages**, sans formulaire obligatoire. Les captures WhatsApp ajoutent des déclarations commerçant sur le haut de gamme et une fourchette exploratoire de 100 à 500 € ; elles justifient une recherche de disposition à payer, pas un changement de prix public.
 
 ### CTA
 
@@ -188,7 +189,8 @@ Aucune offre commerciale nouvelle n’est validée. Le seul véhicule immédiate
 ### Formulaires
 
 - Navigation par choix : autorisée, sans données personnelles.
-- Liste d’attente : désactivée jusqu’à définition de la finalité et du consentement.
+- Newsletter : deux CTA sont prévus à l'A/B test (« recevoir le guide de choix » / « être informé de la prochaine collection »), mais restent désactivés jusqu’à définition de la finalité, du double opt-in, de la fréquence et du consentement.
+- Réservation saisonnière : test d'intérêt uniquement après confirmation du calendrier et de la capacité ; aucune réservation implicite.
 - Quiz de qualification : désactivé.
 - Chronomètre : interdit.
 
@@ -258,4 +260,34 @@ Le travail d’analyse, de segmentation, d’architecture, de brief, de sélecti
 
 **Production : `NON_AUTORISEE`**
 
+## 15. Complément — positionnement, prix et A/B tests
+
+### Qualification des nouvelles captures
+
+Les captures `IMG_20260828_202643.jpg`, `IMG_20260828_202729.jpg` et `IMG_20260828_202956.jpg` documentent des **déclarations du commerçant** : importance perçue du standing, valeur supposée supérieure, fourchette exploratoire de 100 à 500 € pour certaines pièces et hausse distincte de 3 à 4 % encore travaillée. Elles ne prouvent ni les ventes, ni la disposition à payer, ni une préférence générale des clients aisés. Leur contenu privé ne peut pas servir de témoignage public sans droits et consentement.
+
+### Décision de test
+
+Neuf expériences sont définies dans `artifacts/08-funnel/experimentation-plan.csv` : angle prestige, orientation budget, deux CTA newsletter, intérêt pour la réservation saisonnière, disposition à payer, paiement fractionné, récit fondateur, DA et niveau de langage. Le protocole complet figure dans `artifacts/08-funnel/experimentation-strategy.md`.
+
+Les variantes restent sur **un seul futur domaine affilié**, encore à choisir. Elles peuvent utiliser des landings et des DA différentes, mais pas des sites autonomes à ce stade. Chaque test change une variable principale, fixe à l'avance métrique et garde-fou, et segmente selon une intention ou un budget volontairement déclaré — jamais selon une classe sociale inférée. Le mot « prolétaire » n'est pas utilisé dans les contenus clients.
+
+### Blocages spécifiques
+
+- aucun prix de 100 à 500 € ne peut être affiché avant validation catalogue, marge et commerçant ;
+- aucune newsletter sans consentement traçable et désinscription ;
+- aucune « prochaine collection » sans plan de collection réel ;
+- aucun paiement fractionné sans prestataire et conditions ;
+- aucun claim luxe, premium, qualité constante ou conformité religieuse sans preuve correspondante.
+
 La production ne pourra commencer qu’après un ordre humain explicite ultérieur. Cet ordre devra désigner le périmètre concerné et ne supprimera pas automatiquement les bloqueurs factuels, religieux, opérationnels, juridiques ou techniques listés ci-dessus.
+
+## 16. Build d'aperçu autorisé
+
+Le commanditaire a autorisé le 2026-08-29 la construction du site et son exposition en **preview Vercel avant production**. Le prototype statique couvre les huit routes décidées, signale son état de préproduction et n'active ni catalogue, ni commande, ni collecte newsletter.
+
+Le workflow `.github/workflows/vercel-preview.yml` construit, teste et déploie exclusivement vers l'environnement Vercel `preview`, puis publie l'URL dans la pull request. Il n'emploie jamais l'option `--prod`. Les secrets restent lus par GitHub Actions et ne sont ni affichés ni enregistrés dans le dépôt.
+
+Avant l'URL Vercel, les huit aperçus sont consultables avec `npm run preview` sur `http://localhost:4173`. Ces URLs locales sont des aperçus techniques, pas le domaine public final.
+
+**Build : `AUTORISE` — Preview : `AUTORISEE` — Production : `NON_AUTORISEE`**
